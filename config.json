@@ -4,7 +4,7 @@
   "fod_economie": {
    "naam": "FOD Economie - prijsherzieningsindexen bouw",
    "pagina": "https://economie.fgov.be/nl/themas/ondernemingen/specifieke-sectoren/bouw/prijsherzieningsindexen",
-   "link_regex": "\\.(xlsx|xls|csv)(\\?|$)",
+   "link_regex": "\\.(xlsx|xls|csv)(\\?|$)|waarden-S-s\\.pdf|T0-tot-T5.*\\.pdf",
    "extra_bestanden": [
     "https://economie.fgov.be/sites/default/files/Files/Entreprises/prix-construction-Indice-I-2021.xlsx"
    ]
@@ -30,11 +30,17 @@
  "indices": [
   {
    "code": "s",
-   "naam": "Lonen + sociale lasten (s)",
+   "naam": "Lonen + sociale lasten s/S (cat. A, meer dan 20 werklieden)",
    "bron": "fod_economie",
-   "label_regex": "(^|\\s)s\\s*(=|:|$)|loon|salaire|sociale lasten|charges sociales",
    "offset_vs": 0,
-   "offset_aanbesteding": 0
+   "offset_aanbesteding": 0,
+   "bestand_regex": "waarden-S-s",
+   "pdf": {
+    "type": "s",
+    "grootte": "c",
+    "categorie": "A"
+   },
+   "aanbesteding_vanaf_dag": 11
   },
   {
    "code": "i",
@@ -118,27 +124,39 @@
   },
   {
    "code": "t0",
-   "naam": "Index t0",
+   "naam": "Parameter T0 asfalteerders (S-waarde A20)",
    "bron": "fod_economie",
-   "label_regex": "^\\s*t\\s*0\\b",
    "offset_vs": -1,
-   "offset_aanbesteding": -1
+   "offset_aanbesteding": -1,
+   "bestand_regex": "T0-tot-T5",
+   "pdf": {
+    "type": "T",
+    "kolom": 0
+   }
   },
   {
    "code": "t1",
-   "naam": "Index t1",
+   "naam": "Parameter T1 asfalteerders (S-waarde A20)",
    "bron": "fod_economie",
-   "label_regex": "^\\s*t\\s*1\\b",
    "offset_vs": -1,
-   "offset_aanbesteding": -1
+   "offset_aanbesteding": -1,
+   "bestand_regex": "T0-tot-T5",
+   "pdf": {
+    "type": "T",
+    "kolom": 1
+   }
   },
   {
    "code": "t2",
-   "naam": "Index t2",
+   "naam": "Parameter T2 asfalteerders (S-waarde A20)",
    "bron": "fod_economie",
-   "label_regex": "^\\s*t\\s*2\\b",
    "offset_vs": -1,
-   "offset_aanbesteding": -1
+   "offset_aanbesteding": -1,
+   "bestand_regex": "T0-tot-T5",
+   "pdf": {
+    "type": "T",
+    "kolom": 2
+   }
   },
   {
    "code": "ic",
@@ -176,7 +194,7 @@
    "code": "nace2800",
    "naam": "Afzetprijsindex NACE 28.00 machines (binnenlandse markt)",
    "bron": "statbel_afzetprijzen",
-   "bestand_regex": "OPI",
+   "bestand_regex": "2021_NL",
    "blad_regex": "binnenland",
    "label_regex": "^\\s*(C\\s*)?28(\\.?0+)?\\s*$",
    "offset_vs": -3,
@@ -187,7 +205,7 @@
    "code": "nace0020",
    "naam": "Afzetprijsindex totale industrie zonder bouw (05-36)",
    "bron": "statbel_afzetprijzen",
-   "bestand_regex": "OPI",
+   "bestand_regex": "2021_NL",
    "blad_regex": "binnenland",
    "label_regex": "^\\s*0020\\s*$",
    "offset_vs": -3,
@@ -196,11 +214,11 @@
   },
   {
    "code": "nace2030",
-   "naam": "Afzetprijsindex NACE 20.30 verf en vernis (binnenlandse markt, via FOD Index I-2021)",
-   "bron": "fod_economie",
-   "bestand_regex": "Indice-I",
-   "blad_regex": "\\(Nl\\)",
-   "label_regex": "^\\s*203\\s*$",
+   "naam": "Afzetprijsindex NACE 20.30 verf en vernis (binnenlandse markt)",
+   "bron": "statbel_afzetprijzen",
+   "bestand_regex": "2021_NL",
+   "blad_regex": "binnenland",
+   "label_regex": "^\\s*(C\\s*)?20\\.?30\\s*$",
    "offset_vs": -3,
    "offset_aanbesteding": -1,
    "label_kolom": 0

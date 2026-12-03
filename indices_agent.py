@@ -21,6 +21,7 @@ DOWNLOADS = DATA / "downloads"
 DB = DATA / "indices.json"
 HANDMATIG = BASIS / "handmatig.csv"
 LOG = DATA / "agent.log"
+META_SLEUTELS = ("naam", "bron", "offset_vs", "offset_aanbesteding", "bron_url", "aanbesteding_vanaf_dag")
 UA = {"User-Agent": "Mozilla/5.0 (indices-agent; maandelijkse prijsherziening)"}
 
 MAANDEN = {
@@ -132,8 +133,16 @@ def lees_tabellen(pad: Path):
         return out
     if suf in (".xlsx", ".xlsm"):
         import openpyxl
-        wb = openpyxl.load_workbook(pad, data_only=True, read_only=True)
-        return [(ws.title, [list(r) for r in ws.iter_rows(values_only=True)]) for ws in wb.worksheets]
+        try:
+            wb = openpyxl.load_workbook(pad, data_only=True, read_only=True)
+            out = [(ws.title, [list(r) for r in ws.iter_rows(values_only=True)]) for ws in wb.worksheets]
+        except Exception:
+            out = []
+        if not out or max(len(g) for _, g in out) <= 2:  # beschadigd of foute afmetingen: ruw lezen
+            ruw = lees_xlsx_ruw(pad)
+            if ruw and max(len(g) for _, g in ruw) > max([len(g) for _, g in out] + [0]):
+                return ruw
+        return out
     if suf == ".xls":
         import xlrd
         wb = xlrd.open_workbook(pad)
@@ -164,6 +173,97 @@ def lees_tabellen(pad: Path):
             dialect = csv.excel
         return [("csv", [[c if c != "" else None for c in r] for r in csv.reader(io.StringIO(tekst), dialect)])]
     return []
+
+
+def lees_xlsx_ruw(pad):
+    """Leest een .xlsx rechtstreeks uit de XML (voor bestanden die openpyxl niet aankan)."""
+    import xml.etree.ElementTree as ET
+    ns = {"m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main",
+          "r": "http://schemas.openxmlformats.org/officeDocument/2006/relationships"}
+    with zipfile.ZipFile(pad) as z:
+        namen = set(z.namelist())
+        gedeeld = []
+        if "xl/sharedStrings.xml" in namen:
+            for si in ET.fromstring(z.read("xl/sharedStrings.xml")).findall("m:si", ns):
+                gedeeld.append("".join(t.text or "" for t in si.iter("{%s}t" % ns["m"])))
+        rels = {rel.get("Id"): rel.get("Target") for rel in ET.fromstring(z.read("xl/_rels/workbook.xml.rels"))}
+        out = []
+        for sh in ET.fromstring(z.read("xl/workbook.xml")).find("m:sheets", ns):
+            doel = rels.get(sh.get("{%s}id" % ns["r"]), "")
+            doel = doel.lstrip("/") if doel.startswith("/") else "xl/" + doel
+            if doel not in namen:
+                continue
+            grid = {}
+            for c in ET.fromstring(z.read(doel)).iter("{%s}c" % ns["m"]):
+                ref = c.get("r"); m = re.match(r"([A-Z]+)(\d+)", ref or "")
+                if not m:
+                    continue
+                kol = 0
+                for ch in m.group(1):
+                    kol = kol * 26 + ord(ch) - 64
+                v = c.find("m:v", ns); t = c.get("t")
+                if t == "s" and v is not None:
+                    val = gedeeld[int(v.text)]
+                elif t == "inlineStr":
+                    val = "".join(x.text or "" for x in c.iter("{%s}t" % ns["m"]))
+                elif v is not None and v.text is not None:
+                    val = v.text if t in ("str", "e") else (float(v.text) if re.fullmatch(r"-?[\d.]+(E-?\d+)?", v.text) else v.text)
+                else:
+                    continue
+                grid.setdefault(int(m.group(2)) - 1, {})[kol - 1] = val
+            if grid:
+                nr, nc = max(grid) + 1, max(max(r) for r in grid.values()) + 1
+                out.append((sh.get("name"), [[grid.get(i, {}).get(j) for j in range(nc)] for i in range(nr)]))
+            else:
+                out.append((sh.get("name"), []))
+        return out
+
+
+# ---------------------------------------------------------------- PDF's (FOD Economie: s/S en T0-T5)
+def pdf_tekst(pad):
+    import pypdf
+    t = " ".join((pg.extract_text() or "") for pg in pypdf.PdfReader(str(pad)).pages)
+    t = re.sub(r"\s+", " ", t)
+    return re.sub(r"(\d{1,2})/ ?(\d{2})/ ?(\d{4})", r"\1/\2/\3", t)
+
+
+def reeks_pdf_T(tekst, kolom):
+    """Tabel 'Parameters T0 tot T5 met S-waarde A20': datum gevolgd door 6 waarden."""
+    reeks = {}
+    for m in re.finditer(r"\b\d{1,2}/(\d{2})/(\d{4})\*?\s+((?:[\d.]+,\d+\s+){5}[\d.]+,\d+)", tekst):
+        waarden = m.group(3).split()
+        reeks[f"{m.group(2)}-{m.group(1)}"] = getal(waarden[kolom])
+    return reeks
+
+
+def reeks_pdf_s(tekst, grootte="c", categorie="A", offerte_vanaf="11/06/2007"):
+    """Omzendbrieven 'Waarden S en s': waarde 'gemiddeld loon + sociale lasten' per periode,
+    voor de gekozen grootte van werkgever (a/b/c) en categorie (A-D). Elke maand van de periode krijgt de waarde."""
+    perioden = {van: tot for van, tot in re.findall(
+        r"sociale lasten van (\d{2}/\d{2}/\d{4}) tot (\d{2}/\d{2}/\d{4})", tekst)}
+    starts = list(re.finditer(r'Waarden kleine "?s"? op (\d{2}/\d{2}/\d{4}) voor de offerten neergelegd vanaf '
+                              + re.escape(offerte_vanaf), tekst))
+    kol = "ABCD".index(categorie.upper())
+    reeks = {}
+    for k, m in enumerate(starts):
+        einde = tekst.find('Waarden kleine', m.end())
+        deel = tekst[m.end(): einde if einde > 0 else len(tekst)]
+        g = re.search(re.escape(grootte) + r"\) voor werkgevers", deel)
+        if not g:
+            continue
+        w = re.search(r"s op\s+([\d.]+,\d+)\s+([\d.]+,\d+)\s+([\d.]+,\d+)\s+([\d.]+,\d+)", deel[g.end():])
+        if not w:
+            continue
+        waarde = getal(w.group(kol + 1))
+        d, mnd, jr = m.group(1).split("/")
+        van = f"{jr}-{mnd}"
+        tot = perioden.get(m.group(1))
+        tot = f"{tot[6:10]}-{tot[3:5]}" if tot else van
+        maand = van
+        while maand <= tot:
+            reeks[maand] = waarde
+            maand = maand_plus(maand, 1)
+    return reeks
 
 
 # ---------------------------------------------------------------- reeksen zoeken
@@ -386,7 +486,7 @@ def bewaar_db(db):
 
 def zet_waarde(db, code, meta, maand, waarde, bron, nu, wijzigingen):
     idx = db["indices"].setdefault(code, {"waarden": {}})
-    idx.update({k: meta[k] for k in ("naam", "bron", "offset_vs", "offset_aanbesteding", "bron_url") if k in meta})
+    idx.update({k: meta[k] for k in META_SLEUTELS if k in meta})
     oud = idx["waarden"].get(maand)
     if oud and oud.get("handmatig") and bron != "handmatig":
         return
@@ -420,7 +520,7 @@ def run(cfg, diagnose=False):
     db = laad_db()
     nu = dt.datetime.now().isoformat(timespec="seconds")
     wijzigingen, status = [], {}
-    tabellen_per_bron = {}
+    tabellen_per_bron, bestanden_per_bron = {}, {}
 
     for sleutel, bron in cfg["bronnen"].items():
         log(f"Bron: {bron['naam']}")
@@ -432,6 +532,7 @@ def run(cfg, diagnose=False):
             except Exception as e:
                 log(f"  ! kan {b.name} niet lezen ({e})")
         tabellen_per_bron[sleutel] = tabellen
+        bestanden_per_bron[sleutel] = bestanden
         status[sleutel] = {"naam": bron["naam"], "url": bron["pagina"], "bestanden": len(bestanden), "ok": bool(bestanden)}
 
     if diagnose:
@@ -451,6 +552,29 @@ def run(cfg, diagnose=False):
         if ind.get("blad_regex"):
             tabellen = [t for t in tabellen if re.search(ind["blad_regex"], t[1], re.I)] or tabellen
         meta = dict(ind, bron_url=cfg["bronnen"][ind["bron"]]["pagina"])
+        if ind.get("pdf"):
+            spec, beste, waar = ind["pdf"], {}, ""
+            for pad in bestanden_per_bron.get(ind["bron"], []):
+                if pad.suffix.lower() != ".pdf" or not re.search(ind.get("bestand_regex", "."), pad.name, re.I):
+                    continue
+                try:
+                    tekst = pdf_tekst(pad)
+                    reeks = reeks_pdf_T(tekst, spec["kolom"]) if spec["type"] == "T" else \
+                        reeks_pdf_s(tekst, spec.get("grootte", "c"), spec.get("categorie", "A"))
+                except Exception as e:
+                    log(f"  ! kan {pad.name} niet lezen ({e})"); reeks = {}
+                if reeks and (not beste or max(reeks) > max(beste)):
+                    beste, waar = reeks, pad.name
+            if beste:
+                laatste = max(beste)
+                log(f"  ✓ {ind['code']}: {len(beste)} maanden, laatste {laatste} = {beste[laatste]}  ({waar})")
+                for maand, w in beste.items():
+                    zet_waarde(db, ind["code"], meta, maand, w, waar, nu, wijzigingen)
+            else:
+                log(f"  ? {ind['code']}: niet gevonden in de PDF's")
+                db["indices"].setdefault(ind["code"], {"waarden": {}}).update(
+                    {k: meta[k] for k in META_SLEUTELS if k in meta})
+            continue
         if ind.get("ontdek_regex"):
             totaal = {}
             for bestand, blad, grid in tabellen:
@@ -470,7 +594,8 @@ def run(cfg, diagnose=False):
                 reeks = zoek_label(grid, ind["label_regex"], ind.get("uitsluiten_regex"), ind.get("label_kolom"))
             else:
                 reeks = langste_reeks_zonder_label(grid)
-            if len(reeks) > len(beste):
+            # voorkeur: de reeks die het verst loopt (actueelste bestand), daarna de langste
+            if reeks and (not beste or (max(reeks), len(reeks)) > (max(beste), len(beste))):
                 beste, waar = reeks, f"{bestand} / {blad}"
         if beste:
             laatste = max(beste)
@@ -480,7 +605,7 @@ def run(cfg, diagnose=False):
         else:
             log(f"  ? {ind['code']}: niet gevonden in de bronbestanden (vul eventueel handmatig.csv aan)")
             db["indices"].setdefault(ind["code"], {"waarden": {}}).update(
-                {k: meta[k] for k in ("naam", "bron", "offset_vs", "offset_aanbesteding", "bron_url")})
+                {k: meta[k] for k in META_SLEUTELS if k in meta})
 
     lees_handmatig(db, cfg, nu, wijzigingen)
     db["runs"] = (db.get("runs", []) + [{"op": nu, "status": status, "wijzigingen": wijzigingen[:400],

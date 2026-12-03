@@ -99,8 +99,8 @@
       <h2>p = P · (a·s/S + b·i/I + … + c)</h2>
       <label class="f">Bedrag P (vorderingsstaat, excl. btw)</label>
       <input id="bP" type="number" step="0.01" value="10000" style="width:100%">
-      <label class="f">Maand aanbesteding / offerte</label>
-      <input id="bA" type="month" style="width:100%">
+      <label class="f">Datum aanbesteding / opening offertes</label>
+      <input id="bA" type="date" style="width:100%">
       <label class="f">Maand vorderingsstaat (uitvoering)</label>
       <input id="bV" type="month" style="width:100%">
       <label class="f">Termen (index en gewicht)</label>
@@ -236,12 +236,15 @@ function bereken(){
   let som=0, sw=0, ok=true, rijen="";
   termen.forEach(t=>{
     const I=IND[t.c]||{}, ov=I.offset_vs??0, oa=I.offset_aanbesteding??0;
-    const mV=plus(V,ov), mA=plus(A,oa), kv=waarde(t.c,mV), KA=waarde(t.c,mA);
+    // S geldt pas vanaf een bepaalde dag (bv. de 11e): daarvoor geldt nog de waarde van de vorige maand
+    const dagA=+A.slice(8,10), vanaf=I.aanbesteding_vanaf_dag, vroeg=vanaf&&dagA&&dagA<vanaf;
+    const mV=plus(V,ov), mA=plus(plus(A.slice(0,7),vroeg?-1:0),oa), kv=waarde(t.c,mV), KA=waarde(t.c,mA);
+    const notaA = vanaf ? ` · aanbesteding ${vroeg?'vóór':'vanaf'} de ${vanaf}e` : '';
     const ratio = kv!=null&&KA ? r5(kv/KA) : null, term = ratio!=null ? r5(t.w*ratio) : null;
     if(term==null) ok=false; else som+=term; sw+=t.w;
     rijen+=`<tr><td class="code">${t.c}</td><td class="num">${t.w}</td>
       <td class="num">${fmt(kv,2)} <span class="muted">(${maandTxt(mV)})</span></td>
-      <td class="num">${fmt(KA,2)} <span class="muted">(${maandTxt(mA)})</span></td>
+      <td class="num">${fmt(KA,2)} <span class="muted">(${maandTxt(mA)}${notaA})</span></td>
       <td class="num">${ratio==null?'<span class="badge warn">ontbreekt</span>':fmt(ratio,5)}</td><td class="num">${term==null?'–':fmt(term,5)}</td></tr>`;
   });
   const c=r5(1-sw), factor=r5(som+c), p=Math.round(P*factor*100)/100;
@@ -256,7 +259,7 @@ function bereken(){
 }
 ["#bP","#bA","#bV"].forEach(s=>$(s).oninput=bereken);
 (function(){const ms=[...new Set(CODES.flatMap(maanden))].sort(); const l=ms[ms.length-1]||new Date().toISOString().slice(0,7);
-  $("#bV").value=l; $("#bA").value=plus(l,-12);})();
+  $("#bV").value=l; $("#bA").value=plus(l,-12)+"-15";})();
 tekenTermen(); bereken();
 
 // historiek
