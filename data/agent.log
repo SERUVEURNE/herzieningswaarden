@@ -194,3 +194,41 @@
 2026-12-03 13:13:17    NIEUW  k1 2022-12 = 4703.0
 2026-12-03 13:13:17  Klaar: 496 nieuwe/herziene waarden.
 2026-12-03 13:13:17  Dashboard: /home/runner/work/herzieningswaarden/herzieningswaarden/dashboard.html
+2026-12-03 13:20:14  Bron: FOD Economie - prijsherzieningsindexen bouw
+2026-12-03 13:20:15    ↓ prix-construction-Indice-I-2021.xlsx (62 kB)
+2026-12-03 13:20:15    ↓ K1-K2-2018-20xx.xlsx (17 kB)
+2026-12-03 13:20:15    ↓ Indices-T-P-indexen-O-W-2018-20xx.xlsx (176 kB)
+2026-12-03 13:20:16    ↓ Historique-indices-T-P-waarden-O-W-2018-2023.xlsx (103 kB)
+2026-12-03 13:20:16  Bron: Statbel - consumptieprijsindex en gezondheidsindex
+2026-12-03 13:20:17    ↓ List variables.xlsx (10 kB)
+2026-12-03 13:20:17    ↓ CPI All base years.zip (91 kB)
+2026-12-03 13:20:18    ↓ CPI All base years.xlsx (413 kB)
+2026-12-03 13:20:19    ↓ Historiek-1920-conv-2025.xls (857 kB)
+2026-12-03 13:20:19  Bron: Statbel - afzetprijsindexen industrie
+2026-12-03 13:20:20    ↓ PRESS_OPI08_WEB_NL.xlsx (136 kB)
+2026-12-03 13:20:20    ↓ Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx (445 kB)
+2026-12-03 13:20:20    ↓ Statbel_PRESS_OPI_WEB_2021_NL.xlsx (147 kB)
+2026-12-03 13:20:21    ↓ TABEL_WEBSITE_AANGEVERS_NL.xlsx (557 kB)
+2026-12-03 13:20:24    ↓ OPI_Indexation_tool_NL.xlsx (3953 kB)
+2026-12-03 13:20:24    ↓ OPI_coeff_conv_NL.xlsx (21 kB)
+2026-12-03 13:20:24    ↓ voorbeeld hulp indexatie 2024.xlsx (12 kB)
+2026-12-03 13:20:27    ? s: niet gevonden in de bronbestanden (vul eventueel handmatig.csv aan)
+2026-12-03 13:20:27    ✓ i: 72 maanden, laatste 2026-10 = 154.61  (prix-construction-Indice-I-2021.xlsx / I_2021 (Nl))
+2026-12-03 13:20:27    ✓ i+: 72 maanden, laatste 2026-10 = 13881.0  (prix-construction-Indice-I-2021.xlsx / I_2021 (Nl))
+2026-12-03 13:20:27    ✓ k1: 106 maanden, laatste 2026-10 = 5727.0  (K1-K2-2018-20xx.xlsx / NL)
+2026-12-03 13:20:27    ✓ k2: 106 maanden, laatste 2026-10 = 6066.0  (K1-K2-2018-20xx.xlsx / NL)
+2026-12-03 13:20:27    ✓ OW101: 106 maanden, laatste 2026-10 = 108.49  (Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.)
+2026-12-03 13:20:27    ✓ OW131: 106 maanden, laatste 2026-10 = 129.95  (Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.)
+2026-12-03 13:20:28    ? OW549: niet gevonden in de bronbestanden (vul eventueel handmatig.csv aan)
+2026-12-03 13:20:28    ? OW549ter: niet gevonden in de bronbestanden (vul eventueel handmatig.csv aan)
+2026-12-03 13:20:28    ? OW550bis: niet gevonden in de bronbestanden (vul eventueel handmatig.csv aan)
+2026-12-03 13:20:28    ? t0: niet gevonden in de bronbestanden (vul eventueel handmatig.csv aan)
+2026-12-03 13:20:28    ? t1: niet gevonden in de bronbestanden (vul eventueel handmatig.csv aan)
+2026-12-03 13:20:28    ? t2: niet gevonden in de bronbestanden (vul eventueel handmatig.csv aan)
+2026-12-03 13:20:28    ? ic: niet gevonden in de bronbestanden (vul eventueel handmatig.csv aan)
+2026-12-03 13:20:28    ? ig: niet gevonden in de bronbestanden (vul eventueel handmatig.csv aan)
+2026-12-03 13:20:28    ✓ nace2800: 142 maanden, laatste 2026-10 = 131.93  (Statbel_PRESS_OPI_WEB_2021_NL.xlsx / Binnenlandse markt)
+2026-12-03 13:20:28    ✓ nace0020: 142 maanden, laatste 2026-10 = 136.93  (Statbel_PRESS_OPI_WEB_2021_NL.xlsx / Binnenlandse markt)
+2026-12-03 13:20:28    ? nace2030: niet gevonden in de bronbestanden (vul eventueel handmatig.csv aan)
+2026-12-03 13:20:28  Klaar: 0 nieuwe/herziene waarden.
+2026-12-03 13:20:28  Dashboard: /home/runner/work/herzieningswaarden/herzieningswaarden/dashboard.html
