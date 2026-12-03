@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Herzieningsindices – overzicht</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#fff; --ink:#1c2430; --muted:#667085; --line:#e4e7ec;
+    --accent:#1f5fa8; --accent-soft:#e8f0fa; --up:#b42318; --down:#067647; --warn:#b54708; --warn-soft:#fef0c7;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font:14px/1.45 "Segoe UI",system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink)}
+  header{background:var(--card);border-bottom:1px solid var(--line);padding:18px 28px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+  header h1{font-size:19px;margin:0;font-weight:600}
+  header .meta{color:var(--muted);font-size:13px}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .chip{font-size:12px;padding:3px 10px;border-radius:99px;border:1px solid var(--line);background:#fff;color:var(--muted);text-decoration:none}
+  .chip.ok::before{content:"● ";color:var(--down)} .chip.nok::before{content:"● ";color:var(--up)}
+  nav{display:flex;gap:4px;padding:0 28px;background:var(--card);border-bottom:1px solid var(--line)}
+  nav button{border:0;background:none;padding:11px 14px;font:inherit;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent}
+  nav button.actief{color:var(--accent);border-bottom-color:var(--accent);font-weight:600}
+  main{padding:24px 28px;max-width:1300px}
+  section{display:none} section.actief{display:block}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin-bottom:20px}
+  .card h2{font-size:15px;margin:0 0 12px;font-weight:600}
+  table{border-collapse:collapse;width:100%}
+  th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+  th{font-size:12px;color:var(--muted);font-weight:600;background:#fafbfc;position:sticky;top:0}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+  tr:hover td{background:#fafbfc}
+  .code{font-weight:600;font-family:Consolas,monospace}
+  .up{color:var(--up)} .down{color:var(--down)} .muted{color:var(--muted)}
+  .badge{font-size:11px;padding:1px 7px;border-radius:99px;background:var(--accent-soft);color:var(--accent)}
+  .badge.warn{background:var(--warn-soft);color:var(--warn)}
+  input,select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:#fff}
+  .toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+  .grid2{display:grid;grid-template-columns:minmax(320px,420px) 1fr;gap:20px}
+  @media(max-width:900px){.grid2{grid-template-columns:1fr}}
+  label.f{display:block;font-size:12px;color:var(--muted);margin:10px 0 4px}
+  .termen td{padding:5px 6px}
+  .btn{border:1px solid var(--line);background:#fff;border-radius:6px;padding:6px 12px;cursor:pointer;font:inherit}
+  .btn.prim{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .resultaat{font-size:28px;font-weight:600;font-variant-numeric:tabular-nums}
+  .scroll{max-height:560px;overflow:auto;border:1px solid var(--line);border-radius:8px}
+  .leeg{padding:40px;text-align:center;color:var(--muted)}
+  svg text{font-family:inherit}
+  .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:6px}
+  .legend span::before{content:"";display:inline-block;width:10px;height:3px;margin-right:5px;vertical-align:middle;background:var(--c)}
+  .log{font-family:Consolas,monospace;font-size:12px;white-space:pre-wrap;color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Herzieningsindices</h1>
+  <div class="meta" id="meta"></div>
+  <a class="chip" href="Indices_historiek.xlsx" download style="color:var(--accent);border-color:var(--accent);margin-left:auto">⬇ Download Excel</a>
+  <div class="chips" id="bronnen"></div>
+</header>
+<nav>
+  <button data-tab="overzicht" class="actief">Overzicht</button>
+  <button data-tab="grafiek">Grafiek</button>
+  <button data-tab="berekening">Herzieningsberekening</button>
+  <button data-tab="historiek">Historiek</button>
+  <button data-tab="logboek">Logboek</button>
+</nav>
+<main>
+
+<section id="overzicht" class="actief">
+  <div class="card">
+    <div class="toolbar">
+      <input id="zoek" placeholder="Zoek index (bv. ow, nace, s)…" style="width:260px">
+      <span class="muted" id="telling"></span>
+    </div>
+    <div class="scroll"><table id="tabelLaatste"></table></div>
+    <p class="muted" style="font-size:12px;margin:10px 0 0">
+      Kleine letter (s, i, k1…) = waarde voor de vorderingsstaat (VS) · hoofdletter (S, I, K1…) = waarde voor de aanbesteding.
+      “Regel” toont hoeveel maanden vóór de maand van VS / aanbesteding de waarde genomen wordt (bv. NACE: 3 maanden, dus voor november de waarde van augustus). De kolom “Voor VS” toont meteen de waarde die je voor een vorderingsstaat van deze maand gebruikt.
+    </p>
+  </div>
+</section>
+
+<section id="grafiek">
+  <div class="card">
+    <div class="toolbar">
+      <select id="gIdx" multiple size="1" style="min-width:220px;height:auto"></select>
+      <select id="gPeriode"><option value="24">24 maanden</option><option value="60" selected>5 jaar</option><option value="0">Alles</option></select>
+      <label><input type="checkbox" id="gRebase"> Herbaseren (eerste maand = 100)</label>
+      <span class="muted" style="font-size:12px">Ctrl/Cmd-klik om meerdere indices te kiezen</span>
+    </div>
+    <div id="chart"></div>
+    <div class="legend" id="legend"></div>
+  </div>
+</section>
+
+<section id="berekening">
+  <div class="grid2">
+    <div class="card">
+      <h2>p = P · (a·s/S + b·i/I + … + c)</h2>
+      <label class="f">Bedrag P (vorderingsstaat, excl. btw)</label>
+      <input id="bP" type="number" step="0.01" value="10000" style="width:100%">
+      <label class="f">Maand aanbesteding / offerte</label>
+      <input id="bA" type="month" style="width:100%">
+      <label class="f">Maand vorderingsstaat (uitvoering)</label>
+      <input id="bV" type="month" style="width:100%">
+      <label class="f">Termen (index en gewicht)</label>
+      <table class="termen" id="termen"></table>
+      <button class="btn" id="termPlus" style="margin-top:8px">+ term</button>
+      <p class="muted" style="font-size:12px">Vaste term c = 1 − som van de gewichten. Afronding op 5 decimalen zoals in je Excel.</p>
+    </div>
+    <div class="card">
+      <h2>Resultaat</h2>
+      <div id="bRes"></div>
+    </div>
+  </div>
+</section>
+
+<section id="historiek">
+  <div class="card">
+    <div class="toolbar"><button class="btn" id="kopieer">Kopieer tabel (plakken in Excel)</button><span class="muted" id="kopieerOk"></span></div>
+    <div class="scroll"><table id="tabelHist"></table></div>
+  </div>
+</section>
+
+<section id="logboek">
+  <div class="card"><h2>Laatste runs van de agent</h2><div id="runs"></div></div>
+</section>
+</main>
+
+<script>
+const DATA = /*__DATA__*/null;
+const $ = s => document.querySelector(s);
+const IND = (DATA && DATA.indices) || {};
+const CODES = Object.keys(IND).sort((a,b)=>a.localeCompare(b,'nl',{numeric:true}));
+const fmt = (v,d=2) => v==null||isNaN(v) ? "–" : v.toLocaleString('nl-BE',{minimumFractionDigits:d,maximumFractionDigits:d});
+const MN = ["jan","feb","mrt","apr","mei","jun","jul","aug","sep","okt","nov","dec"];
+const maandTxt = ym => ym ? MN[+ym.slice(5)-1]+" "+ym.slice(0,4) : "–";
+const plus = (ym,n) => {const t=+ym.slice(0,4)*12+(+ym.slice(5)-1)+n;return `${Math.floor(t/12)}-${String(t%12+1).padStart(2,'0')}`};
+const maanden = c => Object.keys(IND[c].waarden).sort();
+const waarde = (c,ym) => IND[c] && IND[c].waarden[ym] ? IND[c].waarden[ym].w : null;
+const r5 = x => Math.round(x*1e5)/1e5;
+const KLEUREN = ["#1f5fa8","#c4581a","#2e8540","#8a3ffc","#b42318","#0e7c86","#7a5c00","#d12771"];
+
+// tabs
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll("nav button,section").forEach(e=>e.classList.remove("actief"));
+  b.classList.add("actief"); $("#"+b.dataset.tab).classList.add("actief");
+  if(b.dataset.tab==="grafiek") tekenGrafiek();
+});
+
+// header
+const runs = (DATA&&DATA.runs)||[];
+const laatsteRun = runs[runs.length-1];
+$("#meta").textContent = DATA ? `Bijgewerkt ${new Date(DATA.gegenereerd).toLocaleString('nl-BE')} · ${CODES.length} indices` : "Nog geen data – start de agent.";
+if(laatsteRun) $("#bronnen").innerHTML = Object.values(laatsteRun.status).map(s=>
+  `<a class="chip ${s.ok?'ok':'nok'}" href="${s.url}" target="_blank" title="${s.bestanden} bestand(en) opgehaald">${s.naam.split(' - ')[0]} · ${s.naam.split(' - ')[1]||''}</a>`).join("");
+
+// sparkline
+function spark(c){
+  const ms=maanden(c).slice(-24); if(ms.length<2) return "";
+  const v=ms.map(m=>waarde(c,m)), mi=Math.min(...v), ma=Math.max(...v), w=90,h=22;
+  const pts=v.map((x,i)=>`${(i/(v.length-1)*w).toFixed(1)},${(h-2-(ma===mi?.5:(x-mi)/(ma-mi))*(h-4)).toFixed(1)}`).join(" ");
+  return `<svg width="${w}" height="${h}"><polyline points="${pts}" fill="none" stroke="var(--accent)" stroke-width="1.5"/></svg>`;
+}
+
+// overzicht
+function tekenOverzicht(){
+  const q=$("#zoek").value.trim().toLowerCase();
+  const nu=new Date(), huidig=`${nu.getFullYear()}-${String(nu.getMonth()+1).padStart(2,'0')}`;
+  const rijen=CODES.filter(c=>!q||c.toLowerCase().includes(q)||(IND[c].naam||"").toLowerCase().includes(q)).map(c=>{
+    const ms=maanden(c), l=ms[ms.length-1], v=ms[ms.length-2];
+    const wl=waarde(c,l), wv=v&&waarde(c,v), d=wv?(wl/wv-1)*100:null;
+    const ov=IND[c].offset_vs, oa=IND[c].offset_aanbesteding;
+    // verwacht: de maand die voor een VS van deze maand nodig is (min. 1 maand terug), met 1 maand publicatiemarge
+    const verwacht=plus(huidig, Math.min(ov??-1,-1)-1);
+    const oud = l && l<verwacht;
+    const mH=plus(huidig, ov??0), wH=waarde(c,mH);
+    const hand = l && IND[c].waarden[l].handmatig;
+    return `<tr><td class="code">${c}</td><td>${IND[c].naam||""} ${hand?'<span class="badge">handmatig</span>':''}</td>
+      <td>${l?maandTxt(l):'<span class="badge warn">niet gevonden</span>'} ${oud?'<span class="badge warn">verouderd?</span>':''}</td>
+      <td class="num"><b>${fmt(wl,2)}</b></td><td class="num muted">${fmt(wv,2)}</td>
+      <td class="num ${d>0?'up':d<0?'down':''}">${d==null?'–':(d>0?'+':'')+fmt(d,2)+' %'}</td>
+      <td class="num">${wH==null?'<span class="muted">nog niet bekend</span>':'<b>'+fmt(wH,2)+'</b>'} <span class="muted">(${maandTxt(mH)})</span></td>
+      <td>${spark(c)}</td>
+      <td class="muted">VS ${ov??'?'} · aanb. ${oa??'?'}</td>
+      <td>${IND[c].bron_url?`<a href="${IND[c].bron_url}" target="_blank">bron</a>`:''}</td></tr>`;
+  });
+  $("#tabelLaatste").innerHTML=`<tr><th>Code</th><th>Index</th><th>Laatste maand</th><th class="num">Waarde</th><th class="num">Vorige</th><th class="num">Δ</th><th class="num" id="kolHuidig2"></th><th>24 mnd</th><th>Regel</th><th></th></tr>`+
+    (rijen.join("")||`<tr><td colspan="10" class="leeg">Geen indices. Start <code>run_agent.bat</code>.</td></tr>`);
+  $("#telling").textContent=`${rijen.length} indices`;
+  const th=$("#kolHuidig2"); if(th) th.textContent=`Voor VS ${maandTxt(huidig)}`;
+}
+$("#zoek").oninput=tekenOverzicht;
+
+// grafiek
+function vulSelect(sel, meerdere){
+  sel.innerHTML=CODES.map(c=>`<option value="${c}">${c} – ${IND[c].naam||""}</option>`).join("");
+  if(meerdere){ sel.size=Math.min(8,CODES.length||1); [...sel.options].slice(0,2).forEach(o=>o.selected=true); }
+}
+vulSelect($("#gIdx"),true);
+[$("#gIdx"),$("#gPeriode"),$("#gRebase")].forEach(e=>e.onchange=tekenGrafiek);
+function tekenGrafiek(){
+  const gek=[...$("#gIdx").selectedOptions].map(o=>o.value).slice(0,8);
+  const n=+$("#gPeriode").value, reb=$("#gRebase").checked;
+  if(!gek.length){$("#chart").innerHTML='<div class="leeg">Kies een index</div>';return;}
+  let alle=[...new Set(gek.flatMap(maanden))].sort(); if(n) alle=alle.slice(-n);
+  const series=gek.map(c=>{let pts=alle.map(m=>[m,waarde(c,m)]).filter(p=>p[1]!=null);
+    if(reb&&pts.length){const b=pts[0][1];pts=pts.map(([m,v])=>[m,v/b*100]);} return {c,pts};});
+  const vals=series.flatMap(s=>s.pts.map(p=>p[1])); if(!vals.length){$("#chart").innerHTML='<div class="leeg">Geen data</div>';return;}
+  let mi=Math.min(...vals), ma=Math.max(...vals); const pad=(ma-mi)*.08||1; mi-=pad; ma+=pad;
+  const W=Math.max(600,$("#chart").clientWidth||900), H=380, L=60, R=16, T=14, B=34;
+  const x=m=>L+(alle.indexOf(m)/(Math.max(1,alle.length-1)))*(W-L-R), y=v=>T+(1-(v-mi)/(ma-mi))*(H-T-B);
+  let g=""; for(let i=0;i<=5;i++){const v=mi+(ma-mi)*i/5; g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="#eef0f3"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end" font-size="11" fill="#667085">${fmt(v,1)}</text>`;}
+  const stap=Math.ceil(alle.length/10); alle.forEach((m,i)=>{if(i%stap===0||i===alle.length-1) g+=`<text x="${x(m)}" y="${H-12}" text-anchor="${i===alle.length-1?'end':i===0?'start':'middle'}" font-size="11" fill="#667085">${maandTxt(m)}</text>`;});
+  const lijnen=series.map((s,i)=>`<polyline fill="none" stroke="${KLEUREN[i]}" stroke-width="2" points="${s.pts.map(([m,v])=>x(m).toFixed(1)+","+y(v).toFixed(1)).join(" ")}"/>`+
+    s.pts.map(([m,v])=>`<circle cx="${x(m)}" cy="${y(v)}" r="7" fill="transparent"><title>${s.c} · ${maandTxt(m)}: ${fmt(v,2)}</title></circle>`).join("")).join("");
+  $("#chart").innerHTML=`<svg width="100%" viewBox="0 0 ${W} ${H}">${g}${lijnen}</svg>`;
+  $("#legend").innerHTML=series.map((s,i)=>`<span style="--c:${KLEUREN[i]}">${s.c}</span>`).join("");
+}
+
+// berekening
+const termen=[{c:"s",w:0.30},{c:"i",w:0.60}];
+function tekenTermen(){
+  $("#termen").innerHTML=`<tr><th>Index</th><th>Gewicht</th><th></th></tr>`+termen.map((t,i)=>`<tr>
+    <td><select data-i="${i}" class="tc">${CODES.map(c=>`<option ${c===t.c?'selected':''}>${c}</option>`).join("")||`<option>${t.c}</option>`}</select></td>
+    <td><input data-i="${i}" class="tw" type="number" step="0.01" value="${t.w}" style="width:90px"></td>
+    <td><button class="btn" data-i="${i}" title="verwijder">✕</button></td></tr>`).join("");
+  document.querySelectorAll(".tc").forEach(e=>e.onchange=()=>{termen[e.dataset.i].c=e.value;bereken();});
+  document.querySelectorAll(".tw").forEach(e=>e.oninput=()=>{termen[e.dataset.i].w=parseFloat(e.value)||0;bereken();});
+  document.querySelectorAll("#termen button").forEach(e=>e.onclick=()=>{termen.splice(e.dataset.i,1);tekenTermen();bereken();});
+}
+$("#termPlus").onclick=()=>{termen.push({c:CODES[0]||"",w:0});tekenTermen();bereken();};
+function bereken(){
+  const P=parseFloat($("#bP").value)||0, A=$("#bA").value, V=$("#bV").value;
+  if(!A||!V){$("#bRes").innerHTML='<p class="muted">Vul de maanden in.</p>';return;}
+  let som=0, sw=0, ok=true, rijen="";
+  termen.forEach(t=>{
+    const I=IND[t.c]||{}, ov=I.offset_vs??0, oa=I.offset_aanbesteding??0;
+    const mV=plus(V,ov), mA=plus(A,oa), kv=waarde(t.c,mV), KA=waarde(t.c,mA);
+    const ratio = kv!=null&&KA ? r5(kv/KA) : null, term = ratio!=null ? r5(t.w*ratio) : null;
+    if(term==null) ok=false; else som+=term; sw+=t.w;
+    rijen+=`<tr><td class="code">${t.c}</td><td class="num">${t.w}</td>
+      <td class="num">${fmt(kv,2)} <span class="muted">(${maandTxt(mV)})</span></td>
+      <td class="num">${fmt(KA,2)} <span class="muted">(${maandTxt(mA)})</span></td>
+      <td class="num">${ratio==null?'<span class="badge warn">ontbreekt</span>':fmt(ratio,5)}</td><td class="num">${term==null?'–':fmt(term,5)}</td></tr>`;
+  });
+  const c=r5(1-sw), factor=r5(som+c), p=Math.round(P*factor*100)/100;
+  $("#bRes").innerHTML=`<table><tr><th>Index</th><th class="num">Gewicht</th><th class="num">waarde VS</th><th class="num">waarde aanbesteding</th><th class="num">verhouding</th><th class="num">term</th></tr>${rijen}
+    <tr><td>c (vast)</td><td class="num">${fmt(c,2)}</td><td colspan="3"></td><td class="num">${fmt(c,5)}</td></tr>
+    <tr><td colspan="5"><b>Herzieningscoëfficiënt</b></td><td class="num"><b>${ok?fmt(factor,5):'–'}</b></td></tr></table>
+    ${c<0?'<p class="badge warn">Som van de gewichten is groter dan 1</p>':''}
+    <div style="display:flex;gap:40px;margin-top:20px">
+      <div><div class="muted">p (herzien bedrag)</div><div class="resultaat">${ok?'€ '+fmt(p,2):'–'}</div></div>
+      <div><div class="muted">p − P (herziening)</div><div class="resultaat">${ok?'€ '+fmt(p-P,2):'–'}</div></div>
+    </div>`;
+}
+["#bP","#bA","#bV"].forEach(s=>$(s).oninput=bereken);
+(function(){const ms=[...new Set(CODES.flatMap(maanden))].sort(); const l=ms[ms.length-1]||new Date().toISOString().slice(0,7);
+  $("#bV").value=l; $("#bA").value=plus(l,-12);})();
+tekenTermen(); bereken();
+
+// historiek
+function tekenHist(){
+  const ms=[...new Set(CODES.flatMap(maanden))].sort().reverse();
+  $("#tabelHist").innerHTML=`<tr><th>Maand</th>${CODES.map(c=>`<th class="num">${c}</th>`).join("")}</tr>`+
+    ms.map(m=>`<tr><td>${m}</td>${CODES.map(c=>`<td class="num">${fmt(waarde(c,m),2)}</td>`).join("")}</tr>`).join("");
+}
+$("#kopieer").onclick=()=>{
+  const ms=[...new Set(CODES.flatMap(maanden))].sort().reverse();
+  const t=["Maand\t"+CODES.join("\t"),...ms.map(m=>m+"\t"+CODES.map(c=>{const v=waarde(c,m);return v==null?"":String(v).replace(".",",")}).join("\t"))].join("\n");
+  navigator.clipboard.writeText(t).then(()=>$("#kopieerOk").textContent="Gekopieerd ✓");
+};
+
+// logboek
+$("#runs").innerHTML=runs.length?runs.slice().reverse().map(r=>`<p><b>${new Date(r.op).toLocaleString('nl-BE')}</b> – ${r.aantal_wijzigingen} nieuwe/herziene waarden</p>
+  <div class="log">${(r.wijzigingen||[]).slice(0,40).join("\n")}${r.aantal_wijzigingen>40?"\n…":""}</div>`).join("<hr>"):'<p class="muted">Nog geen runs.</p>';
+
+tekenOverzicht(); tekenHist();
+</script>
+</body>
+</html>

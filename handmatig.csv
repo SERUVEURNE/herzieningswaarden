@@ -1,0 +1,4 @@
+# Handmatige waarden (overschrijven de automatisch opgehaalde). Formaat: code;maand;waarde
+# Gebruik dit als een index (nog) niet automatisch gevonden wordt. Voorbeeld:
+# k1;2026-11;123,45
+code;maand;waarde

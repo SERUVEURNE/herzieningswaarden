@@ -1,0 +1,7 @@
+data/downloads/
+data/diagnose.txt
+data/laatste_run.txt
+__pycache__/
+dashboard.html
+Indices_historiek.xlsx
+site/

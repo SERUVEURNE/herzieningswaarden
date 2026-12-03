@@ -1,0 +1,59 @@
+name: Indices ophalen en publiceren
+
+on:
+  schedule:
+    # 1, 2, 3, 5 en 10 van elke maand om 08:00 UTC (09:00 Belgische wintertijd)
+    - cron: "0 8 1,2,3,5,10 * *"
+  workflow_dispatch: {}          # knop "Run workflow" om handmatig te starten
+  push:
+    branches: [main]
+    paths: ["handmatig.csv", "config.json", "dashboard_sjabloon.html", "indices_agent.py"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: indices
+  cancel-in-progress: false
+
+jobs:
+  bijwerken:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publiceer.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Benodigdheden installeren
+        run: pip install -r requirements.txt
+
+      - name: Indices ophalen
+        run: python indices_agent.py
+
+      - name: Historiek bewaren in de repository
+        run: |
+          git config user.name "indices-agent"
+          git config user.email "indices-agent@users.noreply.github.com"
+          git add data/indices.json data/agent.log
+          git diff --cached --quiet || git commit -m "Indices bijgewerkt $(date +%Y-%m-%d)"
+          git push
+
+      - name: Website klaarzetten
+        run: |
+          mkdir -p site
+          cp dashboard.html site/index.html
+          cp Indices_historiek.xlsx site/
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: publiceer
+        uses: actions/deploy-pages@v4
