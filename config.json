@@ -142,21 +142,35 @@
   },
   {
    "code": "ic",
-   "naam": "Consumptieprijsindex",
+   "naam": "Consumptieprijsindex (basis 2013 = 100)",
    "bron": "statbel_cpi",
-   "label_regex": "consumptieprijsindex|^\\s*cpi\\b|indice des prix",
-   "uitsluiten_regex": "afgevlakt|gezondheid|sant",
    "offset_vs": -1,
-   "offset_aanbesteding": -1
+   "offset_aanbesteding": -1,
+   "bestand_regex": "CPI All base years\\.xlsx",
+   "lang": {
+    "jaar": "NM_YR",
+    "maand": "NM_MTH",
+    "waarde": "MS_CPI_IDX",
+    "filter": {
+     "NM_BASE_YR": 2013
+    }
+   }
   },
   {
    "code": "ig",
-   "naam": "Gezondheidsindex",
+   "naam": "Gezondheidsindex (basis 2013 = 100)",
    "bron": "statbel_cpi",
-   "label_regex": "gezondheidsindex|indice sant",
-   "uitsluiten_regex": "afgevlakt|liss",
    "offset_vs": -1,
-   "offset_aanbesteding": -1
+   "offset_aanbesteding": -1,
+   "bestand_regex": "CPI All base years\\.xlsx",
+   "lang": {
+    "jaar": "NM_YR",
+    "maand": "NM_MTH",
+    "waarde": "MS_HLTH_IDX",
+    "filter": {
+     "NM_BASE_YR": 2013
+    }
+   }
   },
   {
    "code": "nace2800",
@@ -182,11 +196,11 @@
   },
   {
    "code": "nace2030",
-   "naam": "Afzetprijsindex NACE 20.30 verf en vernis (binnenlandse markt)",
-   "bron": "statbel_afzetprijzen",
-   "bestand_regex": "OPI",
-   "blad_regex": "binnenland",
-   "label_regex": "^\\s*(C\\s*)?20\\.?30\\s*$",
+   "naam": "Afzetprijsindex NACE 20.30 verf en vernis (binnenlandse markt, via FOD Index I-2021)",
+   "bron": "fod_economie",
+   "bestand_regex": "Indice-I",
+   "blad_regex": "\\(Nl\\)",
+   "label_regex": "^\\s*203\\s*$",
    "offset_vs": -3,
    "offset_aanbesteding": -1,
    "label_kolom": 0

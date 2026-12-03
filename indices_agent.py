@@ -176,7 +176,7 @@ def reeks_in_rij(grid, r, c):
         if w is None:
             continue
         maand, jr = None, None
-        for i in range(r - 1, max(-1, r - 40), -1):
+        for i in range(r - 1, -1, -1):  # kop kan ver boven de rij staan (lange lijsten)
             cel = grid[i][j] if j < len(grid[i]) else None
             maand = maand_van(cel)
             if maand:
@@ -262,6 +262,24 @@ def reeks_blok(grid, r, c):
                 if w is not None:
                     reeks[f"{jr:04d}-{mn:02d}"] = w
         return reeks
+    return {}
+
+
+def reeks_lang(grid, spec):
+    """Lange tabel met kolommen (bv. Statbel CPI): jaar, maand, waarde + optionele filter (basisjaar)."""
+    for h, rij in enumerate(grid[:20]):
+        koppen = {str(v).strip(): j for j, v in enumerate(rij) if v is not None}
+        if all(k in koppen for k in (spec["jaar"], spec["maand"], spec["waarde"])):
+            jy, jm, jw = koppen[spec["jaar"]], koppen[spec["maand"]], koppen[spec["waarde"]]
+            filt = {koppen[k]: str(v) for k, v in spec.get("filter", {}).items() if k in koppen}
+            reeks = {}
+            for r in grid[h + 1:]:
+                if any(str(getal(r[j]) if getal(r[j]) is None else int(getal(r[j]))) != v for j, v in filt.items() if j < len(r)):
+                    continue
+                jr, mn, w = jaar(r[jy]), getal(r[jm]), getal(r[jw])
+                if jr and mn and 1 <= mn <= 12 and w is not None:
+                    reeks[f"{jr:04d}-{int(mn):02d}"] = w
+            return reeks
     return {}
 
 
@@ -446,8 +464,12 @@ def run(cfg, diagnose=False):
             continue
         beste, waar = {}, ""
         for bestand, blad, grid in tabellen:
-            reeks = zoek_label(grid, ind["label_regex"], ind.get("uitsluiten_regex"), ind.get("label_kolom")) if ind.get("label_regex") \
-                else langste_reeks_zonder_label(grid)
+            if ind.get("lang"):
+                reeks = reeks_lang(grid, ind["lang"])
+            elif ind.get("label_regex"):
+                reeks = zoek_label(grid, ind["label_regex"], ind.get("uitsluiten_regex"), ind.get("label_kolom"))
+            else:
+                reeks = langste_reeks_zonder_label(grid)
             if len(reeks) > len(beste):
                 beste, waar = reeks, f"{bestand} / {blad}"
         if beste:
