@@ -1,12 +1,74 @@
 {
  "indices": {
   "s": {
-   "waarden": {},
-   "naam": "Lonen + sociale lasten (s)",
+   "waarden": {
+    "2026-10": {
+     "w": 40.36,
+     "bron": "prijzen-bouw-waarden-S-s.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-11": {
+     "w": 40.36,
+     "bron": "prijzen-bouw-waarden-S-s.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-12": {
+     "w": 40.36,
+     "bron": "prijzen-bouw-waarden-S-s.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-07": {
+     "w": 40.016,
+     "bron": "prijzen-bouw-waarden-S-s.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-08": {
+     "w": 40.016,
+     "bron": "prijzen-bouw-waarden-S-s.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-09": {
+     "w": 40.016,
+     "bron": "prijzen-bouw-waarden-S-s.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-04": {
+     "w": 39.539,
+     "bron": "prijzen-bouw-waarden-S-s.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-05": {
+     "w": 39.539,
+     "bron": "prijzen-bouw-waarden-S-s.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-06": {
+     "w": 39.539,
+     "bron": "prijzen-bouw-waarden-S-s.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-02": {
+     "w": 39.095,
+     "bron": "prijzen-bouw-waarden-S-s.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-03": {
+     "w": 39.095,
+     "bron": "prijzen-bouw-waarden-S-s.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-01": {
+     "w": 39.081,
+     "bron": "prijzen-bouw-waarden-S-s.pdf",
+     "op": "2026-12-03T13:44:59"
+    }
+   },
+   "naam": "Lonen + sociale lasten s/S (cat. A, meer dan 20 werklieden)",
    "bron": "fod_economie",
    "offset_vs": 0,
    "offset_aanbesteding": 0,
-   "bron_url": "https://economie.fgov.be/nl/themas/ondernemingen/specifieke-sectoren/bouw/prijsherzieningsindexen"
+   "bron_url": "https://economie.fgov.be/nl/themas/ondernemingen/specifieke-sectoren/bouw/prijsherzieningsindexen",
+   "aanbesteding_vanaf_dag": 11
   },
   "i": {
    "waarden": {
@@ -4520,24 +4582,3057 @@
    "bron_url": "https://economie.fgov.be/nl/themas/ondernemingen/specifieke-sectoren/bouw/prijsherzieningsindexen"
   },
   "t0": {
-   "waarden": {},
-   "naam": "Index t0",
+   "waarden": {
+    "2026-10": {
+     "w": 85.06,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-09": {
+     "w": 82.14,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-08": {
+     "w": 79.73,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-07": {
+     "w": 79.35,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-06": {
+     "w": 82.79,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-05": {
+     "w": 83.06,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-04": {
+     "w": 84.7,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-03": {
+     "w": 75.21,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-02": {
+     "w": 69.62,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-01": {
+     "w": 69.21,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-12": {
+     "w": 69.67,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-11": {
+     "w": 71.26,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-10": {
+     "w": 70.4,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-09": {
+     "w": 71.47,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-08": {
+     "w": 72.02,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-07": {
+     "w": 72.92,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-06": {
+     "w": 71.92,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-05": {
+     "w": 71.76,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-04": {
+     "w": 73.18,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-03": {
+     "w": 74.51,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-02": {
+     "w": 75.02,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-01": {
+     "w": 74.25,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-12": {
+     "w": 74.69,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-11": {
+     "w": 75.34,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-10": {
+     "w": 73.04,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-09": {
+     "w": 74.24,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-08": {
+     "w": 75.38,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-07": {
+     "w": 75.95,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-06": {
+     "w": 74.95,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-05": {
+     "w": 75.78,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-04": {
+     "w": 74.89,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-03": {
+     "w": 73.96,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-02": {
+     "w": 73.62,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-01": {
+     "w": 72.78,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-12": {
+     "w": 71.92,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-11": {
+     "w": 75.06,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-10": {
+     "w": 78.58,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-09": {
+     "w": 76.8,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-08": {
+     "w": 73.84,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-07": {
+     "w": 72.63,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-06": {
+     "w": 71.08,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-05": {
+     "w": 70.82,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-04": {
+     "w": 69.1,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-03": {
+     "w": 68.9,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-02": {
+     "w": 68.44,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-01": {
+     "w": 67.95,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-12": {
+     "w": 71.23,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-11": {
+     "w": 72.87,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-10": {
+     "w": 76.0,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-09": {
+     "w": 74.8,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-08": {
+     "w": 74.69,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-07": {
+     "w": 77.59,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-06": {
+     "w": 78.19,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-05": {
+     "w": 76.56,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-04": {
+     "w": 74.99,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-03": {
+     "w": 72.17,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-02": {
+     "w": 64.86,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-01": {
+     "w": 63.28,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-12": {
+     "w": 61.6,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-11": {
+     "w": 61.39,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-10": {
+     "w": 58.79,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-09": {
+     "w": 57.0,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-08": {
+     "w": 56.77,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-07": {
+     "w": 56.01,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-06": {
+     "w": 55.48,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-05": {
+     "w": 55.21,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-04": {
+     "w": 54.65,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-03": {
+     "w": 53.79,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-02": {
+     "w": 52.76,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-01": {
+     "w": 51.26,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-12": {
+     "w": 50.48,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-11": {
+     "w": 50.31,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-10": {
+     "w": 50.53,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-09": {
+     "w": 51.26,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-08": {
+     "w": 51.17,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-07": {
+     "w": 50.36,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-06": {
+     "w": 48.86,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-05": {
+     "w": 48.03,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-04": {
+     "w": 49.43,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-03": {
+     "w": 51.75,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-02": {
+     "w": 52.65,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-01": {
+     "w": 52.93,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-12": {
+     "w": 53.87,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-11": {
+     "w": 54.99,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-10": {
+     "w": 55.14,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-09": {
+     "w": 55.68,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-08": {
+     "w": 56.28,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-07": {
+     "w": 56.41,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-06": {
+     "w": 56.39,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-05": {
+     "w": 56.45,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-04": {
+     "w": 55.69,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-03": {
+     "w": 54.87,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-02": {
+     "w": 53.53,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-01": {
+     "w": 54.33,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-12": {
+     "w": 55.72,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-11": {
+     "w": 56.56,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-10": {
+     "w": 56.32,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-09": {
+     "w": 55.81,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-08": {
+     "w": 55.4,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-07": {
+     "w": 54.63,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-06": {
+     "w": 53.63,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-05": {
+     "w": 51.67,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-04": {
+     "w": 50.55,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-03": {
+     "w": 50.36,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-02": {
+     "w": 50.74,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-01": {
+     "w": 50.94,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-12": {
+     "w": 49.95,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-11": {
+     "w": 49.65,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-10": {
+     "w": 49.11,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-09": {
+     "w": 48.86,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-08": {
+     "w": 48.93,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-07": {
+     "w": 48.39,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-06": {
+     "w": 48.27,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-05": {
+     "w": 48.2,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-04": {
+     "w": 49.03,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-03": {
+     "w": 49.21,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-02": {
+     "w": 49.46,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-01": {
+     "w": 48.44,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-12": {
+     "w": 47.47,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-11": {
+     "w": 46.47,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-10": {
+     "w": 46.1,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-09": {
+     "w": 45.61,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-08": {
+     "w": 45.11,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-07": {
+     "w": 45.48,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-06": {
+     "w": 44.81,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-05": {
+     "w": 43.34,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-04": {
+     "w": 41.98,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-03": {
+     "w": 41.79,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-02": {
+     "w": 41.67,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-01": {
+     "w": 42.96,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-12": {
+     "w": 43.74,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-11": {
+     "w": 44.78,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-10": {
+     "w": 45.33,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-09": {
+     "w": 46.07,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-08": {
+     "w": 47.83,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-07": {
+     "w": 49.39,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-06": {
+     "w": 49.61,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-05": {
+     "w": 49.36,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-04": {
+     "w": 48.45,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-03": {
+     "w": 48.35,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-02": {
+     "w": 47.56,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-01": {
+     "w": 50.39,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-12": {
+     "w": 52.04,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-11": {
+     "w": 54.51,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-10": {
+     "w": 55.36,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-09": {
+     "w": 56.05,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-08": {
+     "w": 56.29,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-07": {
+     "w": 56.25,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-06": {
+     "w": 56.36,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-05": {
+     "w": 56.25,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-04": {
+     "w": 56.44,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-03": {
+     "w": 56.65,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-02": {
+     "w": 57.32,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-01": {
+     "w": 57.42,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-12": {
+     "w": 57.26,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-11": {
+     "w": 57.46,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-10": {
+     "w": 58.09,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-09": {
+     "w": 58.51,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-08": {
+     "w": 57.93,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-07": {
+     "w": 57.49,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-06": {
+     "w": 57.37,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-05": {
+     "w": 57.44,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-04": {
+     "w": 57.86,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-03": {
+     "w": 58.31,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-02": {
+     "w": 59.18,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-01": {
+     "w": 58.19,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-12": {
+     "w": 58.19,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-11": {
+     "w": 59.02,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-10": {
+     "w": 60.08,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-09": {
+     "w": 59.84,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-08": {
+     "w": 58.32,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-07": {
+     "w": 58.22,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-06": {
+     "w": 58.61,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-05": {
+     "w": 59.44,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-04": {
+     "w": 59.64,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-03": {
+     "w": 59.38,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-02": {
+     "w": 57.23,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-01": {
+     "w": 56.62,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-12": {
+     "w": 56.12,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-11": {
+     "w": 56.09,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-10": {
+     "w": 55.79,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-09": {
+     "w": 55.46,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-08": {
+     "w": 55.36,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-07": {
+     "w": 55.49,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-06": {
+     "w": 55.41,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-05": {
+     "w": 55.34,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-04": {
+     "w": 54.79,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-03": {
+     "w": 53.8,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-02": {
+     "w": 52.16,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-01": {
+     "w": 51.51,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-12": {
+     "w": 49.42,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-11": {
+     "w": 49.01,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-10": {
+     "w": 49.12,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-09": {
+     "w": 49.07,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-08": {
+     "w": 49.18,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-07": {
+     "w": 48.93,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-06": {
+     "w": 49.11,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-05": {
+     "w": 48.87,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-04": {
+     "w": 48.62,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-03": {
+     "w": 48.21,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-02": {
+     "w": 47.72,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-01": {
+     "w": 47.27,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    }
+   },
+   "naam": "Parameter T0 asfalteerders (S-waarde A20)",
    "bron": "fod_economie",
    "offset_vs": -1,
    "offset_aanbesteding": -1,
    "bron_url": "https://economie.fgov.be/nl/themas/ondernemingen/specifieke-sectoren/bouw/prijsherzieningsindexen"
   },
   "t1": {
-   "waarden": {},
-   "naam": "Index t1",
+   "waarden": {
+    "2026-10": {
+     "w": 101.34,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-09": {
+     "w": 96.9,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-08": {
+     "w": 94.32,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-07": {
+     "w": 94.35,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-06": {
+     "w": 101.06,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-05": {
+     "w": 100.55,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-04": {
+     "w": 102.64,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-03": {
+     "w": 88.91,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-02": {
+     "w": 81.35,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-01": {
+     "w": 80.92,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-12": {
+     "w": 82.29,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-11": {
+     "w": 84.36,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-10": {
+     "w": 83.32,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-09": {
+     "w": 85.01,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-08": {
+     "w": 86.06,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-07": {
+     "w": 87.23,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-06": {
+     "w": 85.86,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-05": {
+     "w": 85.75,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-04": {
+     "w": 87.97,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-03": {
+     "w": 89.8,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-02": {
+     "w": 90.32,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-01": {
+     "w": 89.08,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-12": {
+     "w": 90.15,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-11": {
+     "w": 90.88,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-10": {
+     "w": 87.18,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-09": {
+     "w": 89.42,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-08": {
+     "w": 91.19,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-07": {
+     "w": 91.61,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-06": {
+     "w": 90.14,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-05": {
+     "w": 91.56,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-04": {
+     "w": 90.38,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-03": {
+     "w": 88.8,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-02": {
+     "w": 87.9,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-01": {
+     "w": 87.16,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-12": {
+     "w": 85.83,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-11": {
+     "w": 90.67,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-10": {
+     "w": 96.16,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-09": {
+     "w": 93.72,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-08": {
+     "w": 89.18,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-07": {
+     "w": 87.96,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-06": {
+     "w": 85.67,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-05": {
+     "w": 86.26,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-04": {
+     "w": 83.09,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-03": {
+     "w": 82.85,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-02": {
+     "w": 82.2,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-01": {
+     "w": 81.12,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-12": {
+     "w": 85.61,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-11": {
+     "w": 87.45,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-10": {
+     "w": 91.76,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-09": {
+     "w": 91.62,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-08": {
+     "w": 91.71,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-07": {
+     "w": 96.3,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-06": {
+     "w": 96.86,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-05": {
+     "w": 95.07,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-04": {
+     "w": 92.59,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-03": {
+     "w": 88.0,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-02": {
+     "w": 78.63,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-01": {
+     "w": 76.51,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-12": {
+     "w": 75.21,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-11": {
+     "w": 74.68,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-10": {
+     "w": 71.56,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-09": {
+     "w": 69.61,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-08": {
+     "w": 69.43,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-07": {
+     "w": 68.2,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-06": {
+     "w": 67.41,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-05": {
+     "w": 67.16,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-04": {
+     "w": 66.37,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-03": {
+     "w": 64.91,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-02": {
+     "w": 63.34,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-01": {
+     "w": 61.16,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-12": {
+     "w": 59.96,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-11": {
+     "w": 59.96,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-10": {
+     "w": 60.46,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-09": {
+     "w": 61.72,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-08": {
+     "w": 61.46,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-07": {
+     "w": 60.05,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-06": {
+     "w": 57.79,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-05": {
+     "w": 56.79,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-04": {
+     "w": 59.09,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-03": {
+     "w": 62.54,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-02": {
+     "w": 63.47,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-01": {
+     "w": 63.72,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-12": {
+     "w": 64.9,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-11": {
+     "w": 66.82,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-10": {
+     "w": 67.05,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-09": {
+     "w": 67.94,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-08": {
+     "w": 69.07,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-07": {
+     "w": 69.24,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-06": {
+     "w": 69.35,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-05": {
+     "w": 69.11,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-04": {
+     "w": 67.92,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-03": {
+     "w": 66.76,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-02": {
+     "w": 64.75,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-01": {
+     "w": 66.36,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-12": {
+     "w": 68.71,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-11": {
+     "w": 69.62,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-10": {
+     "w": 68.93,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-09": {
+     "w": 68.34,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-08": {
+     "w": 67.82,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-07": {
+     "w": 66.59,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-06": {
+     "w": 64.92,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-05": {
+     "w": 61.68,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-04": {
+     "w": 60.09,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-03": {
+     "w": 59.95,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-02": {
+     "w": 60.59,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-01": {
+     "w": 60.78,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-12": {
+     "w": 59.2,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-11": {
+     "w": 58.72,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-10": {
+     "w": 58.01,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-09": {
+     "w": 57.7,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-08": {
+     "w": 57.95,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-07": {
+     "w": 57.15,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-06": {
+     "w": 57.14,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-05": {
+     "w": 56.89,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-04": {
+     "w": 58.08,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-03": {
+     "w": 58.46,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-02": {
+     "w": 58.78,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-01": {
+     "w": 57.06,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-12": {
+     "w": 55.53,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-11": {
+     "w": 54.17,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-10": {
+     "w": 53.46,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-09": {
+     "w": 52.9,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-08": {
+     "w": 52.17,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-07": {
+     "w": 52.68,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-06": {
+     "w": 51.37,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-05": {
+     "w": 49.11,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-04": {
+     "w": 47.11,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-03": {
+     "w": 46.81,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-02": {
+     "w": 46.87,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-01": {
+     "w": 49.01,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-12": {
+     "w": 50.06,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-11": {
+     "w": 51.42,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-10": {
+     "w": 52.3,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-09": {
+     "w": 53.44,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-08": {
+     "w": 56.33,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-07": {
+     "w": 58.57,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-06": {
+     "w": 58.75,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-05": {
+     "w": 58.22,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-04": {
+     "w": 56.91,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-03": {
+     "w": 56.76,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-02": {
+     "w": 55.5,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-01": {
+     "w": 60.58,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-12": {
+     "w": 63.09,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-11": {
+     "w": 66.67,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-10": {
+     "w": 67.92,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-09": {
+     "w": 68.8,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-08": {
+     "w": 69.17,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-07": {
+     "w": 69.09,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-06": {
+     "w": 69.22,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-05": {
+     "w": 69.08,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-04": {
+     "w": 69.42,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-03": {
+     "w": 69.8,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-02": {
+     "w": 70.82,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-01": {
+     "w": 70.98,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-12": {
+     "w": 70.64,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-11": {
+     "w": 71.04,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-10": {
+     "w": 72.03,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-09": {
+     "w": 72.58,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-08": {
+     "w": 71.76,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-07": {
+     "w": 71.0,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-06": {
+     "w": 71.02,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-05": {
+     "w": 71.13,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-04": {
+     "w": 71.8,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-03": {
+     "w": 72.33,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-02": {
+     "w": 73.56,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-01": {
+     "w": 72.06,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-12": {
+     "w": 72.21,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-11": {
+     "w": 73.46,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-10": {
+     "w": 75.05,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-09": {
+     "w": 74.63,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-08": {
+     "w": 72.71,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-07": {
+     "w": 72.87,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-06": {
+     "w": 73.76,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-05": {
+     "w": 74.84,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-04": {
+     "w": 75.03,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-03": {
+     "w": 74.61,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-02": {
+     "w": 71.14,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-01": {
+     "w": 70.23,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-12": {
+     "w": 69.65,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-11": {
+     "w": 69.55,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-10": {
+     "w": 69.24,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-09": {
+     "w": 68.8,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-08": {
+     "w": 68.76,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-07": {
+     "w": 68.91,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-06": {
+     "w": 68.94,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-05": {
+     "w": 68.82,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-04": {
+     "w": 67.64,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-03": {
+     "w": 66.17,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-02": {
+     "w": 63.77,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-01": {
+     "w": 62.9,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-12": {
+     "w": 60.4,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-11": {
+     "w": 60.0,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-10": {
+     "w": 60.24,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-09": {
+     "w": 60.23,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-08": {
+     "w": 60.44,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-07": {
+     "w": 60.04,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-06": {
+     "w": 60.25,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-05": {
+     "w": 59.86,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-04": {
+     "w": 59.48,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-03": {
+     "w": 59.05,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-02": {
+     "w": 58.5,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-01": {
+     "w": 57.68,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    }
+   },
+   "naam": "Parameter T1 asfalteerders (S-waarde A20)",
    "bron": "fod_economie",
    "offset_vs": -1,
    "offset_aanbesteding": -1,
    "bron_url": "https://economie.fgov.be/nl/themas/ondernemingen/specifieke-sectoren/bouw/prijsherzieningsindexen"
   },
   "t2": {
-   "waarden": {},
-   "naam": "Index t2",
+   "waarden": {
+    "2026-10": {
+     "w": 73.85,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-09": {
+     "w": 71.98,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-08": {
+     "w": 69.7,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-07": {
+     "w": 69.03,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-06": {
+     "w": 70.2,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-05": {
+     "w": 71.02,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-04": {
+     "w": 72.34,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-03": {
+     "w": 65.78,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-02": {
+     "w": 61.56,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2026-01": {
+     "w": 61.17,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-12": {
+     "w": 60.99,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-11": {
+     "w": 62.25,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-10": {
+     "w": 61.51,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-09": {
+     "w": 62.15,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-08": {
+     "w": 62.36,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-07": {
+     "w": 63.07,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-06": {
+     "w": 62.33,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-05": {
+     "w": 62.14,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-04": {
+     "w": 62.99,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-03": {
+     "w": 63.98,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-02": {
+     "w": 64.48,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2025-01": {
+     "w": 64.03,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-12": {
+     "w": 64.04,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-11": {
+     "w": 64.64,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-10": {
+     "w": 63.31,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-09": {
+     "w": 63.79,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-08": {
+     "w": 64.49,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-07": {
+     "w": 65.16,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-06": {
+     "w": 64.49,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-05": {
+     "w": 64.91,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-04": {
+     "w": 64.23,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-03": {
+     "w": 63.74,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-02": {
+     "w": 63.79,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2024-01": {
+     "w": 62.88,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-12": {
+     "w": 62.34,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-11": {
+     "w": 64.31,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-10": {
+     "w": 66.47,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-09": {
+     "w": 65.14,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-08": {
+     "w": 63.28,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-07": {
+     "w": 62.07,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-06": {
+     "w": 61.04,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-05": {
+     "w": 60.19,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-04": {
+     "w": 59.47,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-03": {
+     "w": 59.29,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-02": {
+     "w": 58.96,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2023-01": {
+     "w": 58.89,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-12": {
+     "w": 61.33,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-11": {
+     "w": 62.82,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-10": {
+     "w": 65.15,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-09": {
+     "w": 63.2,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-08": {
+     "w": 62.96,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-07": {
+     "w": 64.7,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-06": {
+     "w": 65.31,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-05": {
+     "w": 63.8,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-04": {
+     "w": 62.86,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-03": {
+     "w": 61.26,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-02": {
+     "w": 55.37,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2022-01": {
+     "w": 54.16,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-12": {
+     "w": 52.23,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-11": {
+     "w": 52.24,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-10": {
+     "w": 49.99,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-09": {
+     "w": 48.32,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-08": {
+     "w": 48.06,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-07": {
+     "w": 47.62,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-06": {
+     "w": 47.27,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-05": {
+     "w": 46.99,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-04": {
+     "w": 46.59,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-03": {
+     "w": 46.14,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-02": {
+     "w": 45.48,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2021-01": {
+     "w": 44.46,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-12": {
+     "w": 43.96,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-11": {
+     "w": 43.68,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-10": {
+     "w": 43.7,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-09": {
+     "w": 44.06,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-08": {
+     "w": 44.1,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-07": {
+     "w": 43.71,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-06": {
+     "w": 42.73,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-05": {
+     "w": 42.02,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-04": {
+     "w": 42.79,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-03": {
+     "w": 44.32,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-02": {
+     "w": 45.21,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-01": {
+     "w": 45.52,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-12": {
+     "w": 46.29,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-11": {
+     "w": 46.85,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-10": {
+     "w": 46.94,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-09": {
+     "w": 47.25,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-08": {
+     "w": 47.47,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-07": {
+     "w": 47.58,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-06": {
+     "w": 47.47,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-05": {
+     "w": 47.73,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-04": {
+     "w": 47.27,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-03": {
+     "w": 46.7,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-02": {
+     "w": 45.81,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-01": {
+     "w": 46.06,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-12": {
+     "w": 46.78,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-11": {
+     "w": 47.57,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-10": {
+     "w": 47.64,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-09": {
+     "w": 47.18,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-08": {
+     "w": 46.85,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-07": {
+     "w": 46.4,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-06": {
+     "w": 45.86,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-05": {
+     "w": 44.79,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-04": {
+     "w": 44.0,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-03": {
+     "w": 43.77,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-02": {
+     "w": 43.97,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-01": {
+     "w": 44.18,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-12": {
+     "w": 43.59,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-11": {
+     "w": 43.42,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-10": {
+     "w": 43.0,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-09": {
+     "w": 42.79,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-08": {
+     "w": 42.74,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-07": {
+     "w": 42.37,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-06": {
+     "w": 42.17,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-05": {
+     "w": 42.24,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-04": {
+     "w": 42.81,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-03": {
+     "w": 42.86,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-02": {
+     "w": 43.06,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-01": {
+     "w": 42.52,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-12": {
+     "w": 41.95,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-11": {
+     "w": 41.19,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-10": {
+     "w": 41.05,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-09": {
+     "w": 40.62,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-08": {
+     "w": 40.27,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-07": {
+     "w": 40.54,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-06": {
+     "w": 40.31,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-05": {
+     "w": 39.4,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-04": {
+     "w": 38.47,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-03": {
+     "w": 38.36,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-02": {
+     "w": 38.12,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-01": {
+     "w": 38.83,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-12": {
+     "w": 39.41,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-11": {
+     "w": 40.23,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-10": {
+     "w": 40.55,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-09": {
+     "w": 41.01,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-08": {
+     "w": 42.0,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-07": {
+     "w": 43.09,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-06": {
+     "w": 43.33,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-05": {
+     "w": 43.27,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-04": {
+     "w": 42.65,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-03": {
+     "w": 42.58,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-02": {
+     "w": 42.12,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-01": {
+     "w": 43.39,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-12": {
+     "w": 44.44,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-11": {
+     "w": 46.14,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-10": {
+     "w": 46.7,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-09": {
+     "w": 47.27,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-08": {
+     "w": 47.42,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-07": {
+     "w": 47.41,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-06": {
+     "w": 47.5,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-05": {
+     "w": 47.42,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-04": {
+     "w": 47.5,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-03": {
+     "w": 47.59,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-02": {
+     "w": 48.03,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2014-01": {
+     "w": 48.08,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-12": {
+     "w": 48.04,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-11": {
+     "w": 48.1,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-10": {
+     "w": 48.49,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-09": {
+     "w": 48.81,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-08": {
+     "w": 48.41,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-07": {
+     "w": 48.19,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-06": {
+     "w": 47.97,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-05": {
+     "w": 48.0,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-04": {
+     "w": 48.26,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-03": {
+     "w": 48.66,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-02": {
+     "w": 49.27,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2013-01": {
+     "w": 48.63,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-12": {
+     "w": 48.54,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-11": {
+     "w": 49.07,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-10": {
+     "w": 49.76,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-09": {
+     "w": 49.64,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-08": {
+     "w": 48.4,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-07": {
+     "w": 48.13,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-06": {
+     "w": 48.17,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-05": {
+     "w": 48.82,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-04": {
+     "w": 49.04,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-03": {
+     "w": 48.88,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-02": {
+     "w": 47.64,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2012-01": {
+     "w": 47.25,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-12": {
+     "w": 46.79,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-11": {
+     "w": 46.81,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-10": {
+     "w": 46.51,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-09": {
+     "w": 46.27,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-08": {
+     "w": 46.12,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-07": {
+     "w": 46.25,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-06": {
+     "w": 46.09,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-05": {
+     "w": 46.06,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-04": {
+     "w": 45.94,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-03": {
+     "w": 45.28,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-02": {
+     "w": 44.17,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2011-01": {
+     "w": 43.67,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-12": {
+     "w": 41.87,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-11": {
+     "w": 41.45,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-10": {
+     "w": 41.47,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-09": {
+     "w": 41.38,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-08": {
+     "w": 41.42,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-07": {
+     "w": 41.28,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-06": {
+     "w": 41.44,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-05": {
+     "w": 41.3,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-04": {
+     "w": 41.14,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-03": {
+     "w": 40.75,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-02": {
+     "w": 40.3,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2010-01": {
+     "w": 40.1,
+     "bron": "prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf",
+     "op": "2026-12-03T13:44:59"
+    }
+   },
+   "naam": "Parameter T2 asfalteerders (S-waarde A20)",
    "bron": "fod_economie",
    "offset_vs": -1,
    "offset_aanbesteding": -1,
@@ -12592,371 +15687,721 @@
   "nace2030": {
    "waarden": {
     "2020-11": {
-     "w": 137.0800000000005,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 85.6,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2020-12": {
-     "w": 137.1500000000005,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 85.59,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2021-01": {
-     "w": 137.6200000000005,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 92.27,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2021-02": {
-     "w": 139.3400000000005,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 93.91,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2021-03": {
-     "w": 139.1100000000005,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 94.86,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2021-04": {
-     "w": 140.93000000000052,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 97.87,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2021-05": {
-     "w": 142.8,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 99.86,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2021-06": {
-     "w": 143.6000000000005,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 100.54,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2021-07": {
-     "w": 145.7500000000005,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 102.2,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2021-08": {
-     "w": 148.56000000000054,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 102.4,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2021-09": {
-     "w": 151.76000000000053,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 101.94,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2021-10": {
-     "w": 154.29000000000053,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 103.51,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2021-11": {
-     "w": 161.33000000000058,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 104.05,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2021-12": {
-     "w": 161.24000000000058,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 106.59,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2022-01": {
-     "w": 160.61000000000058,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 107.14,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2022-02": {
-     "w": 167.2600000000006,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 110.01,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2022-03": {
-     "w": 167.3400000000006,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 111.25,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2022-04": {
-     "w": 168.1200000000006,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 118.13,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2022-05": {
-     "w": 169.6500000000006,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 121.32,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2022-06": {
-     "w": 171.4300000000006,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 124.8,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2022-07": {
-     "w": 172.1400000000006,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 128.28,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2022-08": {
-     "w": 176.18000000000063,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 122.85,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2022-09": {
-     "w": 178.05000000000064,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 120.08,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2022-10": {
-     "w": 176.60000000000062,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 121.09,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2022-11": {
-     "w": 176.33000000000064,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 116.35,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2022-12": {
-     "w": 176.24000000000063,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 123.52,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2023-01": {
-     "w": 176.15000000000063,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 122.32,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2023-02": {
-     "w": 174.99000000000063,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 121.5,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2023-03": {
-     "w": 175.57,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 110.41,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2023-04": {
-     "w": 176.41000000000062,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 110.51,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2023-05": {
-     "w": 176.26000000000062,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 131.91,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2023-06": {
-     "w": 175.7000000000006,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 130.61,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2023-07": {
-     "w": 175.13000000000062,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 141.08,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2023-08": {
-     "w": 175.03000000000063,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 141.73,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2023-09": {
-     "w": 177.26,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 137.19,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2023-10": {
-     "w": 170.5,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 130.59,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2023-11": {
-     "w": 174.75,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 123.35,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2023-12": {
-     "w": 177.24,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 126.0,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2024-01": {
-     "w": 174.34,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 120.81,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2024-02": {
-     "w": 176.4,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 120.92,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2024-03": {
-     "w": 175.08,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 120.53,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2024-04": {
-     "w": 175.24,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 117.58,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2024-05": {
-     "w": 174.0,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 117.22,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2024-06": {
-     "w": 174.84,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 120.17,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2024-07": {
-     "w": 174.91,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 112.93,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2024-08": {
-     "w": 174.15,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 114.89,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2024-09": {
-     "w": 175.55,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 109.27,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2024-10": {
-     "w": 173.65,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 125.43,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2024-11": {
-     "w": 175.5,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 119.76,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2024-12": {
-     "w": 175.19,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 119.71,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2025-01": {
-     "w": 176.3,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 118.88,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2025-02": {
-     "w": 177.66,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 118.88,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2025-03": {
-     "w": 178.67,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 121.2,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2025-04": {
-     "w": 180.03,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 121.02,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2025-05": {
-     "w": 181.12,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 118.76,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2025-06": {
-     "w": 181.58,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 116.21,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2025-07": {
-     "w": 181.83,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 115.8,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2025-08": {
-     "w": 182.8,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 115.91,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2025-09": {
-     "w": 182.09,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 115.82,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2025-10": {
-     "w": 181.26,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 114.88,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2025-11": {
-     "w": 184.77,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 113.77,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2025-12": {
-     "w": 186.61,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 112.75,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2026-01": {
-     "w": 186.78,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 112.65,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2026-02": {
-     "w": 189.24,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 112.67,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2026-03": {
-     "w": 189.04,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 113.28,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2026-04": {
-     "w": 186.2,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 128.78,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2026-05": {
-     "w": 192.7,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 152.01,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2026-06": {
-     "w": 192.61,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 155.89,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2026-07": {
-     "w": 192.97,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 147.84,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2026-08": {
-     "w": 196.13,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 131.65,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2026-09": {
-     "w": 196.26,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 131.65,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     },
     "2026-10": {
-     "w": 196.56,
-     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
-     "op": "2026-12-03T13:25:41"
+     "w": 132.46,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-01": {
+     "w": 89.19,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-02": {
+     "w": 86.12,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-03": {
+     "w": 83.78,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-04": {
+     "w": 86.97,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-05": {
+     "w": 90.35,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-06": {
+     "w": 93.23,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-07": {
+     "w": 94.1,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-08": {
+     "w": 94.07,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-09": {
+     "w": 91.57,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-10": {
+     "w": 89.2,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-11": {
+     "w": 86.3,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2015-12": {
+     "w": 86.06,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-01": {
+     "w": 86.32,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-02": {
+     "w": 83.77,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-03": {
+     "w": 83.58,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-04": {
+     "w": 83.93,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-05": {
+     "w": 86.13,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-06": {
+     "w": 85.5,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-07": {
+     "w": 87.94,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-08": {
+     "w": 86.82,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-09": {
+     "w": 87.41,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-10": {
+     "w": 87.66,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-11": {
+     "w": 88.99,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2016-12": {
+     "w": 87.41,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-01": {
+     "w": 88.8,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-02": {
+     "w": 91.36,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-03": {
+     "w": 94.3,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-04": {
+     "w": 95.77,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-05": {
+     "w": 96.38,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-06": {
+     "w": 94.98,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-07": {
+     "w": 94.65,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-08": {
+     "w": 92.06,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-09": {
+     "w": 92.37,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-10": {
+     "w": 93.94,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-11": {
+     "w": 94.39,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2017-12": {
+     "w": 94.66,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-01": {
+     "w": 94.51,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-02": {
+     "w": 95.22,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-03": {
+     "w": 96.51,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-04": {
+     "w": 96.06,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-05": {
+     "w": 95.7,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-06": {
+     "w": 96.04,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-07": {
+     "w": 97.96,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-08": {
+     "w": 98.32,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-09": {
+     "w": 98.55,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-10": {
+     "w": 97.2,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-11": {
+     "w": 96.34,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2018-12": {
+     "w": 95.94,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-01": {
+     "w": 94.82,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-02": {
+     "w": 95.67,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-03": {
+     "w": 91.39,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-04": {
+     "w": 91.38,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-05": {
+     "w": 91.72,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-06": {
+     "w": 91.96,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-07": {
+     "w": 92.75,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-08": {
+     "w": 90.6,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-09": {
+     "w": 90.7,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-10": {
+     "w": 89.31,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-11": {
+     "w": 89.47,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2019-12": {
+     "w": 88.96,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-01": {
+     "w": 88.45,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-02": {
+     "w": 88.24,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-03": {
+     "w": 88.56,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-04": {
+     "w": 88.52,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-05": {
+     "w": 85.34,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-06": {
+     "w": 84.79,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-07": {
+     "w": 85.66,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-08": {
+     "w": 86.09,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-09": {
+     "w": 86.42,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
+    },
+    "2020-10": {
+     "w": 85.98,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2026-12-03T13:44:59"
     }
    },
-   "naam": "Afzetprijsindex NACE 20.30 verf en vernis (binnenlandse markt, via FOD Index I-2021)",
-   "bron": "fod_economie",
+   "naam": "Afzetprijsindex NACE 20.30 verf en vernis (binnenlandse markt)",
+   "bron": "statbel_afzetprijzen",
    "offset_vs": -3,
    "offset_aanbesteding": -1,
-   "bron_url": "https://economie.fgov.be/nl/themas/ondernemingen/specifieke-sectoren/bouw/prijsherzieningsindexen"
+   "bron_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/prijzen/afzetprijsindexen-industrie"
   }
  },
  "runs": [
@@ -14218,6 +17663,432 @@
     "NIEUW  ic 1956-10 = 13.74"
    ],
    "aantal_wijzigingen": 1708
+  },
+  {
+   "op": "2026-12-03T13:44:59",
+   "status": {
+    "fod_economie": {
+     "naam": "FOD Economie - prijsherzieningsindexen bouw",
+     "url": "https://economie.fgov.be/nl/themas/ondernemingen/specifieke-sectoren/bouw/prijsherzieningsindexen",
+     "bestanden": 6,
+     "ok": true
+    },
+    "statbel_cpi": {
+     "naam": "Statbel - consumptieprijsindex en gezondheidsindex",
+     "url": "https://statbel.fgov.be/nl/open-data/consumptieprijsindex-en-gezondheidsindex",
+     "bestanden": 4,
+     "ok": true
+    },
+    "statbel_afzetprijzen": {
+     "naam": "Statbel - afzetprijsindexen industrie",
+     "url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/prijzen/afzetprijsindexen-industrie",
+     "bestanden": 7,
+     "ok": true
+    }
+   },
+   "wijzigingen": [
+    "NIEUW  s 2026-10 = 40.36",
+    "NIEUW  s 2026-11 = 40.36",
+    "NIEUW  s 2026-12 = 40.36",
+    "NIEUW  s 2026-07 = 40.016",
+    "NIEUW  s 2026-08 = 40.016",
+    "NIEUW  s 2026-09 = 40.016",
+    "NIEUW  s 2026-04 = 39.539",
+    "NIEUW  s 2026-05 = 39.539",
+    "NIEUW  s 2026-06 = 39.539",
+    "NIEUW  s 2026-02 = 39.095",
+    "NIEUW  s 2026-03 = 39.095",
+    "NIEUW  s 2026-01 = 39.081",
+    "NIEUW  t0 2026-10 = 85.06",
+    "NIEUW  t0 2026-09 = 82.14",
+    "NIEUW  t0 2026-08 = 79.73",
+    "NIEUW  t0 2026-07 = 79.35",
+    "NIEUW  t0 2026-06 = 82.79",
+    "NIEUW  t0 2026-05 = 83.06",
+    "NIEUW  t0 2026-04 = 84.7",
+    "NIEUW  t0 2026-03 = 75.21",
+    "NIEUW  t0 2026-02 = 69.62",
+    "NIEUW  t0 2026-01 = 69.21",
+    "NIEUW  t0 2025-12 = 69.67",
+    "NIEUW  t0 2025-11 = 71.26",
+    "NIEUW  t0 2025-10 = 70.4",
+    "NIEUW  t0 2025-09 = 71.47",
+    "NIEUW  t0 2025-08 = 72.02",
+    "NIEUW  t0 2025-07 = 72.92",
+    "NIEUW  t0 2025-06 = 71.92",
+    "NIEUW  t0 2025-05 = 71.76",
+    "NIEUW  t0 2025-04 = 73.18",
+    "NIEUW  t0 2025-03 = 74.51",
+    "NIEUW  t0 2025-02 = 75.02",
+    "NIEUW  t0 2025-01 = 74.25",
+    "NIEUW  t0 2024-12 = 74.69",
+    "NIEUW  t0 2024-11 = 75.34",
+    "NIEUW  t0 2024-10 = 73.04",
+    "NIEUW  t0 2024-09 = 74.24",
+    "NIEUW  t0 2024-08 = 75.38",
+    "NIEUW  t0 2024-07 = 75.95",
+    "NIEUW  t0 2024-06 = 74.95",
+    "NIEUW  t0 2024-05 = 75.78",
+    "NIEUW  t0 2024-04 = 74.89",
+    "NIEUW  t0 2024-03 = 73.96",
+    "NIEUW  t0 2024-02 = 73.62",
+    "NIEUW  t0 2024-01 = 72.78",
+    "NIEUW  t0 2023-12 = 71.92",
+    "NIEUW  t0 2023-11 = 75.06",
+    "NIEUW  t0 2023-10 = 78.58",
+    "NIEUW  t0 2023-09 = 76.8",
+    "NIEUW  t0 2023-08 = 73.84",
+    "NIEUW  t0 2023-07 = 72.63",
+    "NIEUW  t0 2023-06 = 71.08",
+    "NIEUW  t0 2023-05 = 70.82",
+    "NIEUW  t0 2023-04 = 69.1",
+    "NIEUW  t0 2023-03 = 68.9",
+    "NIEUW  t0 2023-02 = 68.44",
+    "NIEUW  t0 2023-01 = 67.95",
+    "NIEUW  t0 2022-12 = 71.23",
+    "NIEUW  t0 2022-11 = 72.87",
+    "NIEUW  t0 2022-10 = 76.0",
+    "NIEUW  t0 2022-09 = 74.8",
+    "NIEUW  t0 2022-08 = 74.69",
+    "NIEUW  t0 2022-07 = 77.59",
+    "NIEUW  t0 2022-06 = 78.19",
+    "NIEUW  t0 2022-05 = 76.56",
+    "NIEUW  t0 2022-04 = 74.99",
+    "NIEUW  t0 2022-03 = 72.17",
+    "NIEUW  t0 2022-02 = 64.86",
+    "NIEUW  t0 2022-01 = 63.28",
+    "NIEUW  t0 2021-12 = 61.6",
+    "NIEUW  t0 2021-11 = 61.39",
+    "NIEUW  t0 2021-10 = 58.79",
+    "NIEUW  t0 2021-09 = 57.0",
+    "NIEUW  t0 2021-08 = 56.77",
+    "NIEUW  t0 2021-07 = 56.01",
+    "NIEUW  t0 2021-06 = 55.48",
+    "NIEUW  t0 2021-05 = 55.21",
+    "NIEUW  t0 2021-04 = 54.65",
+    "NIEUW  t0 2021-03 = 53.79",
+    "NIEUW  t0 2021-02 = 52.76",
+    "NIEUW  t0 2021-01 = 51.26",
+    "NIEUW  t0 2020-12 = 50.48",
+    "NIEUW  t0 2020-11 = 50.31",
+    "NIEUW  t0 2020-10 = 50.53",
+    "NIEUW  t0 2020-09 = 51.26",
+    "NIEUW  t0 2020-08 = 51.17",
+    "NIEUW  t0 2020-07 = 50.36",
+    "NIEUW  t0 2020-06 = 48.86",
+    "NIEUW  t0 2020-05 = 48.03",
+    "NIEUW  t0 2020-04 = 49.43",
+    "NIEUW  t0 2020-03 = 51.75",
+    "NIEUW  t0 2020-02 = 52.65",
+    "NIEUW  t0 2020-01 = 52.93",
+    "NIEUW  t0 2019-12 = 53.87",
+    "NIEUW  t0 2019-11 = 54.99",
+    "NIEUW  t0 2019-10 = 55.14",
+    "NIEUW  t0 2019-09 = 55.68",
+    "NIEUW  t0 2019-08 = 56.28",
+    "NIEUW  t0 2019-07 = 56.41",
+    "NIEUW  t0 2019-06 = 56.39",
+    "NIEUW  t0 2019-05 = 56.45",
+    "NIEUW  t0 2019-04 = 55.69",
+    "NIEUW  t0 2019-03 = 54.87",
+    "NIEUW  t0 2019-02 = 53.53",
+    "NIEUW  t0 2019-01 = 54.33",
+    "NIEUW  t0 2018-12 = 55.72",
+    "NIEUW  t0 2018-11 = 56.56",
+    "NIEUW  t0 2018-10 = 56.32",
+    "NIEUW  t0 2018-09 = 55.81",
+    "NIEUW  t0 2018-08 = 55.4",
+    "NIEUW  t0 2018-07 = 54.63",
+    "NIEUW  t0 2018-06 = 53.63",
+    "NIEUW  t0 2018-05 = 51.67",
+    "NIEUW  t0 2018-04 = 50.55",
+    "NIEUW  t0 2018-03 = 50.36",
+    "NIEUW  t0 2018-02 = 50.74",
+    "NIEUW  t0 2018-01 = 50.94",
+    "NIEUW  t0 2017-12 = 49.95",
+    "NIEUW  t0 2017-11 = 49.65",
+    "NIEUW  t0 2017-10 = 49.11",
+    "NIEUW  t0 2017-09 = 48.86",
+    "NIEUW  t0 2017-08 = 48.93",
+    "NIEUW  t0 2017-07 = 48.39",
+    "NIEUW  t0 2017-06 = 48.27",
+    "NIEUW  t0 2017-05 = 48.2",
+    "NIEUW  t0 2017-04 = 49.03",
+    "NIEUW  t0 2017-03 = 49.21",
+    "NIEUW  t0 2017-02 = 49.46",
+    "NIEUW  t0 2017-01 = 48.44",
+    "NIEUW  t0 2016-12 = 47.47",
+    "NIEUW  t0 2016-11 = 46.47",
+    "NIEUW  t0 2016-10 = 46.1",
+    "NIEUW  t0 2016-09 = 45.61",
+    "NIEUW  t0 2016-08 = 45.11",
+    "NIEUW  t0 2016-07 = 45.48",
+    "NIEUW  t0 2016-06 = 44.81",
+    "NIEUW  t0 2016-05 = 43.34",
+    "NIEUW  t0 2016-04 = 41.98",
+    "NIEUW  t0 2016-03 = 41.79",
+    "NIEUW  t0 2016-02 = 41.67",
+    "NIEUW  t0 2016-01 = 42.96",
+    "NIEUW  t0 2015-12 = 43.74",
+    "NIEUW  t0 2015-11 = 44.78",
+    "NIEUW  t0 2015-10 = 45.33",
+    "NIEUW  t0 2015-09 = 46.07",
+    "NIEUW  t0 2015-08 = 47.83",
+    "NIEUW  t0 2015-07 = 49.39",
+    "NIEUW  t0 2015-06 = 49.61",
+    "NIEUW  t0 2015-05 = 49.36",
+    "NIEUW  t0 2015-04 = 48.45",
+    "NIEUW  t0 2015-03 = 48.35",
+    "NIEUW  t0 2015-02 = 47.56",
+    "NIEUW  t0 2015-01 = 50.39",
+    "NIEUW  t0 2014-12 = 52.04",
+    "NIEUW  t0 2014-11 = 54.51",
+    "NIEUW  t0 2014-10 = 55.36",
+    "NIEUW  t0 2014-09 = 56.05",
+    "NIEUW  t0 2014-08 = 56.29",
+    "NIEUW  t0 2014-07 = 56.25",
+    "NIEUW  t0 2014-06 = 56.36",
+    "NIEUW  t0 2014-05 = 56.25",
+    "NIEUW  t0 2014-04 = 56.44",
+    "NIEUW  t0 2014-03 = 56.65",
+    "NIEUW  t0 2014-02 = 57.32",
+    "NIEUW  t0 2014-01 = 57.42",
+    "NIEUW  t0 2013-12 = 57.26",
+    "NIEUW  t0 2013-11 = 57.46",
+    "NIEUW  t0 2013-10 = 58.09",
+    "NIEUW  t0 2013-09 = 58.51",
+    "NIEUW  t0 2013-08 = 57.93",
+    "NIEUW  t0 2013-07 = 57.49",
+    "NIEUW  t0 2013-06 = 57.37",
+    "NIEUW  t0 2013-05 = 57.44",
+    "NIEUW  t0 2013-04 = 57.86",
+    "NIEUW  t0 2013-03 = 58.31",
+    "NIEUW  t0 2013-02 = 59.18",
+    "NIEUW  t0 2013-01 = 58.19",
+    "NIEUW  t0 2012-12 = 58.19",
+    "NIEUW  t0 2012-11 = 59.02",
+    "NIEUW  t0 2012-10 = 60.08",
+    "NIEUW  t0 2012-09 = 59.84",
+    "NIEUW  t0 2012-08 = 58.32",
+    "NIEUW  t0 2012-07 = 58.22",
+    "NIEUW  t0 2012-06 = 58.61",
+    "NIEUW  t0 2012-05 = 59.44",
+    "NIEUW  t0 2012-04 = 59.64",
+    "NIEUW  t0 2012-03 = 59.38",
+    "NIEUW  t0 2012-02 = 57.23",
+    "NIEUW  t0 2012-01 = 56.62",
+    "NIEUW  t0 2011-12 = 56.12",
+    "NIEUW  t0 2011-11 = 56.09",
+    "NIEUW  t0 2011-10 = 55.79",
+    "NIEUW  t0 2011-09 = 55.46",
+    "NIEUW  t0 2011-08 = 55.36",
+    "NIEUW  t0 2011-07 = 55.49",
+    "NIEUW  t0 2011-06 = 55.41",
+    "NIEUW  t0 2011-05 = 55.34",
+    "NIEUW  t0 2011-04 = 54.79",
+    "NIEUW  t0 2011-03 = 53.8",
+    "NIEUW  t0 2011-02 = 52.16",
+    "NIEUW  t0 2011-01 = 51.51",
+    "NIEUW  t0 2010-12 = 49.42",
+    "NIEUW  t0 2010-11 = 49.01",
+    "NIEUW  t0 2010-10 = 49.12",
+    "NIEUW  t0 2010-09 = 49.07",
+    "NIEUW  t0 2010-08 = 49.18",
+    "NIEUW  t0 2010-07 = 48.93",
+    "NIEUW  t0 2010-06 = 49.11",
+    "NIEUW  t0 2010-05 = 48.87",
+    "NIEUW  t0 2010-04 = 48.62",
+    "NIEUW  t0 2010-03 = 48.21",
+    "NIEUW  t0 2010-02 = 47.72",
+    "NIEUW  t0 2010-01 = 47.27",
+    "NIEUW  t1 2026-10 = 101.34",
+    "NIEUW  t1 2026-09 = 96.9",
+    "NIEUW  t1 2026-08 = 94.32",
+    "NIEUW  t1 2026-07 = 94.35",
+    "NIEUW  t1 2026-06 = 101.06",
+    "NIEUW  t1 2026-05 = 100.55",
+    "NIEUW  t1 2026-04 = 102.64",
+    "NIEUW  t1 2026-03 = 88.91",
+    "NIEUW  t1 2026-02 = 81.35",
+    "NIEUW  t1 2026-01 = 80.92",
+    "NIEUW  t1 2025-12 = 82.29",
+    "NIEUW  t1 2025-11 = 84.36",
+    "NIEUW  t1 2025-10 = 83.32",
+    "NIEUW  t1 2025-09 = 85.01",
+    "NIEUW  t1 2025-08 = 86.06",
+    "NIEUW  t1 2025-07 = 87.23",
+    "NIEUW  t1 2025-06 = 85.86",
+    "NIEUW  t1 2025-05 = 85.75",
+    "NIEUW  t1 2025-04 = 87.97",
+    "NIEUW  t1 2025-03 = 89.8",
+    "NIEUW  t1 2025-02 = 90.32",
+    "NIEUW  t1 2025-01 = 89.08",
+    "NIEUW  t1 2024-12 = 90.15",
+    "NIEUW  t1 2024-11 = 90.88",
+    "NIEUW  t1 2024-10 = 87.18",
+    "NIEUW  t1 2024-09 = 89.42",
+    "NIEUW  t1 2024-08 = 91.19",
+    "NIEUW  t1 2024-07 = 91.61",
+    "NIEUW  t1 2024-06 = 90.14",
+    "NIEUW  t1 2024-05 = 91.56",
+    "NIEUW  t1 2024-04 = 90.38",
+    "NIEUW  t1 2024-03 = 88.8",
+    "NIEUW  t1 2024-02 = 87.9",
+    "NIEUW  t1 2024-01 = 87.16",
+    "NIEUW  t1 2023-12 = 85.83",
+    "NIEUW  t1 2023-11 = 90.67",
+    "NIEUW  t1 2023-10 = 96.16",
+    "NIEUW  t1 2023-09 = 93.72",
+    "NIEUW  t1 2023-08 = 89.18",
+    "NIEUW  t1 2023-07 = 87.96",
+    "NIEUW  t1 2023-06 = 85.67",
+    "NIEUW  t1 2023-05 = 86.26",
+    "NIEUW  t1 2023-04 = 83.09",
+    "NIEUW  t1 2023-03 = 82.85",
+    "NIEUW  t1 2023-02 = 82.2",
+    "NIEUW  t1 2023-01 = 81.12",
+    "NIEUW  t1 2022-12 = 85.61",
+    "NIEUW  t1 2022-11 = 87.45",
+    "NIEUW  t1 2022-10 = 91.76",
+    "NIEUW  t1 2022-09 = 91.62",
+    "NIEUW  t1 2022-08 = 91.71",
+    "NIEUW  t1 2022-07 = 96.3",
+    "NIEUW  t1 2022-06 = 96.86",
+    "NIEUW  t1 2022-05 = 95.07",
+    "NIEUW  t1 2022-04 = 92.59",
+    "NIEUW  t1 2022-03 = 88.0",
+    "NIEUW  t1 2022-02 = 78.63",
+    "NIEUW  t1 2022-01 = 76.51",
+    "NIEUW  t1 2021-12 = 75.21",
+    "NIEUW  t1 2021-11 = 74.68",
+    "NIEUW  t1 2021-10 = 71.56",
+    "NIEUW  t1 2021-09 = 69.61",
+    "NIEUW  t1 2021-08 = 69.43",
+    "NIEUW  t1 2021-07 = 68.2",
+    "NIEUW  t1 2021-06 = 67.41",
+    "NIEUW  t1 2021-05 = 67.16",
+    "NIEUW  t1 2021-04 = 66.37",
+    "NIEUW  t1 2021-03 = 64.91",
+    "NIEUW  t1 2021-02 = 63.34",
+    "NIEUW  t1 2021-01 = 61.16",
+    "NIEUW  t1 2020-12 = 59.96",
+    "NIEUW  t1 2020-11 = 59.96",
+    "NIEUW  t1 2020-10 = 60.46",
+    "NIEUW  t1 2020-09 = 61.72",
+    "NIEUW  t1 2020-08 = 61.46",
+    "NIEUW  t1 2020-07 = 60.05",
+    "NIEUW  t1 2020-06 = 57.79",
+    "NIEUW  t1 2020-05 = 56.79",
+    "NIEUW  t1 2020-04 = 59.09",
+    "NIEUW  t1 2020-03 = 62.54",
+    "NIEUW  t1 2020-02 = 63.47",
+    "NIEUW  t1 2020-01 = 63.72",
+    "NIEUW  t1 2019-12 = 64.9",
+    "NIEUW  t1 2019-11 = 66.82",
+    "NIEUW  t1 2019-10 = 67.05",
+    "NIEUW  t1 2019-09 = 67.94",
+    "NIEUW  t1 2019-08 = 69.07",
+    "NIEUW  t1 2019-07 = 69.24",
+    "NIEUW  t1 2019-06 = 69.35",
+    "NIEUW  t1 2019-05 = 69.11",
+    "NIEUW  t1 2019-04 = 67.92",
+    "NIEUW  t1 2019-03 = 66.76",
+    "NIEUW  t1 2019-02 = 64.75",
+    "NIEUW  t1 2019-01 = 66.36",
+    "NIEUW  t1 2018-12 = 68.71",
+    "NIEUW  t1 2018-11 = 69.62",
+    "NIEUW  t1 2018-10 = 68.93",
+    "NIEUW  t1 2018-09 = 68.34",
+    "NIEUW  t1 2018-08 = 67.82",
+    "NIEUW  t1 2018-07 = 66.59",
+    "NIEUW  t1 2018-06 = 64.92",
+    "NIEUW  t1 2018-05 = 61.68",
+    "NIEUW  t1 2018-04 = 60.09",
+    "NIEUW  t1 2018-03 = 59.95",
+    "NIEUW  t1 2018-02 = 60.59",
+    "NIEUW  t1 2018-01 = 60.78",
+    "NIEUW  t1 2017-12 = 59.2",
+    "NIEUW  t1 2017-11 = 58.72",
+    "NIEUW  t1 2017-10 = 58.01",
+    "NIEUW  t1 2017-09 = 57.7",
+    "NIEUW  t1 2017-08 = 57.95",
+    "NIEUW  t1 2017-07 = 57.15",
+    "NIEUW  t1 2017-06 = 57.14",
+    "NIEUW  t1 2017-05 = 56.89",
+    "NIEUW  t1 2017-04 = 58.08",
+    "NIEUW  t1 2017-03 = 58.46",
+    "NIEUW  t1 2017-02 = 58.78",
+    "NIEUW  t1 2017-01 = 57.06",
+    "NIEUW  t1 2016-12 = 55.53",
+    "NIEUW  t1 2016-11 = 54.17",
+    "NIEUW  t1 2016-10 = 53.46",
+    "NIEUW  t1 2016-09 = 52.9",
+    "NIEUW  t1 2016-08 = 52.17",
+    "NIEUW  t1 2016-07 = 52.68",
+    "NIEUW  t1 2016-06 = 51.37",
+    "NIEUW  t1 2016-05 = 49.11",
+    "NIEUW  t1 2016-04 = 47.11",
+    "NIEUW  t1 2016-03 = 46.81",
+    "NIEUW  t1 2016-02 = 46.87",
+    "NIEUW  t1 2016-01 = 49.01",
+    "NIEUW  t1 2015-12 = 50.06",
+    "NIEUW  t1 2015-11 = 51.42",
+    "NIEUW  t1 2015-10 = 52.3",
+    "NIEUW  t1 2015-09 = 53.44",
+    "NIEUW  t1 2015-08 = 56.33",
+    "NIEUW  t1 2015-07 = 58.57",
+    "NIEUW  t1 2015-06 = 58.75",
+    "NIEUW  t1 2015-05 = 58.22",
+    "NIEUW  t1 2015-04 = 56.91",
+    "NIEUW  t1 2015-03 = 56.76",
+    "NIEUW  t1 2015-02 = 55.5",
+    "NIEUW  t1 2015-01 = 60.58",
+    "NIEUW  t1 2014-12 = 63.09",
+    "NIEUW  t1 2014-11 = 66.67",
+    "NIEUW  t1 2014-10 = 67.92",
+    "NIEUW  t1 2014-09 = 68.8",
+    "NIEUW  t1 2014-08 = 69.17",
+    "NIEUW  t1 2014-07 = 69.09",
+    "NIEUW  t1 2014-06 = 69.22",
+    "NIEUW  t1 2014-05 = 69.08",
+    "NIEUW  t1 2014-04 = 69.42",
+    "NIEUW  t1 2014-03 = 69.8",
+    "NIEUW  t1 2014-02 = 70.82",
+    "NIEUW  t1 2014-01 = 70.98",
+    "NIEUW  t1 2013-12 = 70.64",
+    "NIEUW  t1 2013-11 = 71.04",
+    "NIEUW  t1 2013-10 = 72.03",
+    "NIEUW  t1 2013-09 = 72.58",
+    "NIEUW  t1 2013-08 = 71.76",
+    "NIEUW  t1 2013-07 = 71.0",
+    "NIEUW  t1 2013-06 = 71.02",
+    "NIEUW  t1 2013-05 = 71.13",
+    "NIEUW  t1 2013-04 = 71.8",
+    "NIEUW  t1 2013-03 = 72.33",
+    "NIEUW  t1 2013-02 = 73.56",
+    "NIEUW  t1 2013-01 = 72.06",
+    "NIEUW  t1 2012-12 = 72.21",
+    "NIEUW  t1 2012-11 = 73.46",
+    "NIEUW  t1 2012-10 = 75.05",
+    "NIEUW  t1 2012-09 = 74.63",
+    "NIEUW  t1 2012-08 = 72.71",
+    "NIEUW  t1 2012-07 = 72.87",
+    "NIEUW  t1 2012-06 = 73.76",
+    "NIEUW  t1 2012-05 = 74.84",
+    "NIEUW  t1 2012-04 = 75.03",
+    "NIEUW  t1 2012-03 = 74.61",
+    "NIEUW  t1 2012-02 = 71.14",
+    "NIEUW  t1 2012-01 = 70.23",
+    "NIEUW  t1 2011-12 = 69.65",
+    "NIEUW  t1 2011-11 = 69.55",
+    "NIEUW  t1 2011-10 = 69.24",
+    "NIEUW  t1 2011-09 = 68.8",
+    "NIEUW  t1 2011-08 = 68.76",
+    "NIEUW  t1 2011-07 = 68.91",
+    "NIEUW  t1 2011-06 = 68.94",
+    "NIEUW  t1 2011-05 = 68.82"
+   ],
+   "aantal_wijzigingen": 760
   }
  ]
 }

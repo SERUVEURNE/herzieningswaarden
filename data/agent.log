@@ -330,3 +330,103 @@
 2026-12-03 13:25:54    NIEUW  OW549 2022-12 = 99.11
 2026-12-03 13:25:54  Klaar: 1708 nieuwe/herziene waarden.
 2026-12-03 13:25:54  Dashboard: /home/runner/work/herzieningswaarden/herzieningswaarden/dashboard.html
+2026-12-03 13:44:59  Bron: FOD Economie - prijsherzieningsindexen bouw
+2026-12-03 13:45:01    ↓ prix-construction-Indice-I-2021.xlsx (62 kB)
+2026-12-03 13:45:01    ↓ K1-K2-2018-20xx.xlsx (17 kB)
+2026-12-03 13:45:01    ↓ Indices-T-P-indexen-O-W-2018-20xx.xlsx (176 kB)
+2026-12-03 13:45:02    ↓ Historique-indices-T-P-waarden-O-W-2018-2023.xlsx (103 kB)
+2026-12-03 13:45:03    ↓ prijzen-bouw-waarden-S-s.pdf (539 kB)
+2026-12-03 13:45:03    ↓ prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf (500 kB)
+2026-12-03 13:45:04  Bron: Statbel - consumptieprijsindex en gezondheidsindex
+2026-12-03 13:45:06    ↓ List variables.xlsx (10 kB)
+2026-12-03 13:45:06    ↓ CPI All base years.zip (91 kB)
+2026-12-03 13:45:08    ↓ CPI All base years.xlsx (413 kB)
+2026-12-03 13:45:11    ↓ Historiek-1920-conv-2025.xls (857 kB)
+2026-12-03 13:45:11  Bron: Statbel - afzetprijsindexen industrie
+2026-12-03 13:45:14    ↓ PRESS_OPI08_WEB_NL.xlsx (136 kB)
+2026-12-03 13:45:16    ↓ Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx (445 kB)
+2026-12-03 13:45:17    ↓ Statbel_PRESS_OPI_WEB_2021_NL.xlsx (147 kB)
+2026-12-03 13:45:18    ↓ TABEL_WEBSITE_AANGEVERS_NL.xlsx (557 kB)
+2026-12-03 13:45:24    ↓ OPI_Indexation_tool_NL.xlsx (3953 kB)
+2026-12-03 13:45:24    ↓ OPI_coeff_conv_NL.xlsx (21 kB)
+2026-12-03 13:45:24    ↓ voorbeeld hulp indexatie 2024.xlsx (12 kB)
+2026-12-03 13:45:28    ✓ s: 12 maanden, laatste 2026-12 = 40.36  (prijzen-bouw-waarden-S-s.pdf)
+2026-12-03 13:45:28    ✓ i: 72 maanden, laatste 2026-10 = 154.61  (prix-construction-Indice-I-2021.xlsx / I_2021 (Nl))
+2026-12-03 13:45:28    ✓ i+: 72 maanden, laatste 2026-10 = 13881.0  (prix-construction-Indice-I-2021.xlsx / I_2021 (Nl))
+2026-12-03 13:45:28    ✓ k1: 106 maanden, laatste 2026-10 = 5727.0  (K1-K2-2018-20xx.xlsx / NL)
+2026-12-03 13:45:28    ✓ k2: 106 maanden, laatste 2026-10 = 6066.0  (K1-K2-2018-20xx.xlsx / NL)
+2026-12-03 13:45:28    ✓ OW101: 106 maanden, laatste 2026-10 = 108.49  (Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.)
+2026-12-03 13:45:29    ✓ OW131: 106 maanden, laatste 2026-10 = 129.95  (Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.)
+2026-12-03 13:45:29    ✓ OW549: 106 maanden, laatste 2026-10 = 134.59  (Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.)
+2026-12-03 13:45:29    ✓ OW549ter: 106 maanden, laatste 2026-10 = 134.59  (Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.)
+2026-12-03 13:45:29    ✓ OW550bis: 106 maanden, laatste 2026-10 = 168.85  (Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.)
+2026-12-03 13:45:29    ✓ t0: 202 maanden, laatste 2026-10 = 85.06  (prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf)
+2026-12-03 13:45:30    ✓ t1: 202 maanden, laatste 2026-10 = 101.34  (prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf)
+2026-12-03 13:45:30    ✓ t2: 202 maanden, laatste 2026-10 = 73.85  (prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf)
+2026-12-03 13:45:30    ✓ ic: 923 maanden, laatste 2026-11 = 143.13  (CPI All base years.xlsx / TA_ALL_BASE_YR)
+2026-12-03 13:45:30    ✓ ig: 395 maanden, laatste 2026-11 = 142.9  (CPI All base years.xlsx / TA_ALL_BASE_YR)
+2026-12-03 13:45:30    ✓ nace2800: 142 maanden, laatste 2026-10 = 131.93  (Statbel_PRESS_OPI_WEB_2021_NL.xlsx / Binnenlandse markt)
+2026-12-03 13:45:30    ✓ nace0020: 142 maanden, laatste 2026-10 = 136.93  (Statbel_PRESS_OPI_WEB_2021_NL.xlsx / Binnenlandse markt)
+2026-12-03 13:45:30    ✓ nace2030: 142 maanden, laatste 2026-10 = 132.46  (Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt)
+2026-12-03 13:45:30    NIEUW  s 2026-10 = 40.36
+2026-12-03 13:45:30    NIEUW  s 2026-11 = 40.36
+2026-12-03 13:45:30    NIEUW  s 2026-12 = 40.36
+2026-12-03 13:45:30    NIEUW  s 2026-07 = 40.016
+2026-12-03 13:45:30    NIEUW  s 2026-08 = 40.016
+2026-12-03 13:45:30    NIEUW  s 2026-09 = 40.016
+2026-12-03 13:45:30    NIEUW  s 2026-04 = 39.539
+2026-12-03 13:45:30    NIEUW  s 2026-05 = 39.539
+2026-12-03 13:45:30    NIEUW  s 2026-06 = 39.539
+2026-12-03 13:45:30    NIEUW  s 2026-02 = 39.095
+2026-12-03 13:45:30    NIEUW  s 2026-03 = 39.095
+2026-12-03 13:45:30    NIEUW  s 2026-01 = 39.081
+2026-12-03 13:45:30    NIEUW  t0 2026-10 = 85.06
+2026-12-03 13:45:30    NIEUW  t0 2026-09 = 82.14
+2026-12-03 13:45:30    NIEUW  t0 2026-08 = 79.73
+2026-12-03 13:45:30    NIEUW  t0 2026-07 = 79.35
+2026-12-03 13:45:30    NIEUW  t0 2026-06 = 82.79
+2026-12-03 13:45:30    NIEUW  t0 2026-05 = 83.06
+2026-12-03 13:45:30    NIEUW  t0 2026-04 = 84.7
+2026-12-03 13:45:30    NIEUW  t0 2026-03 = 75.21
+2026-12-03 13:45:30    NIEUW  t0 2026-02 = 69.62
+2026-12-03 13:45:30    NIEUW  t0 2026-01 = 69.21
+2026-12-03 13:45:30    NIEUW  t0 2025-12 = 69.67
+2026-12-03 13:45:30    NIEUW  t0 2025-11 = 71.26
+2026-12-03 13:45:30    NIEUW  t0 2025-10 = 70.4
+2026-12-03 13:45:30    NIEUW  t0 2025-09 = 71.47
+2026-12-03 13:45:30    NIEUW  t0 2025-08 = 72.02
+2026-12-03 13:45:30    NIEUW  t0 2025-07 = 72.92
+2026-12-03 13:45:30    NIEUW  t0 2025-06 = 71.92
+2026-12-03 13:45:30    NIEUW  t0 2025-05 = 71.76
+2026-12-03 13:45:30    NIEUW  t0 2025-04 = 73.18
+2026-12-03 13:45:30    NIEUW  t0 2025-03 = 74.51
+2026-12-03 13:45:30    NIEUW  t0 2025-02 = 75.02
+2026-12-03 13:45:30    NIEUW  t0 2025-01 = 74.25
+2026-12-03 13:45:30    NIEUW  t0 2024-12 = 74.69
+2026-12-03 13:45:30    NIEUW  t0 2024-11 = 75.34
+2026-12-03 13:45:30    NIEUW  t0 2024-10 = 73.04
+2026-12-03 13:45:30    NIEUW  t0 2024-09 = 74.24
+2026-12-03 13:45:30    NIEUW  t0 2024-08 = 75.38
+2026-12-03 13:45:30    NIEUW  t0 2024-07 = 75.95
+2026-12-03 13:45:30    NIEUW  t0 2024-06 = 74.95
+2026-12-03 13:45:30    NIEUW  t0 2024-05 = 75.78
+2026-12-03 13:45:30    NIEUW  t0 2024-04 = 74.89
+2026-12-03 13:45:30    NIEUW  t0 2024-03 = 73.96
+2026-12-03 13:45:30    NIEUW  t0 2024-02 = 73.62
+2026-12-03 13:45:30    NIEUW  t0 2024-01 = 72.78
+2026-12-03 13:45:30    NIEUW  t0 2023-12 = 71.92
+2026-12-03 13:45:30    NIEUW  t0 2023-11 = 75.06
+2026-12-03 13:45:30    NIEUW  t0 2023-10 = 78.58
+2026-12-03 13:45:30    NIEUW  t0 2023-09 = 76.8
+2026-12-03 13:45:30    NIEUW  t0 2023-08 = 73.84
+2026-12-03 13:45:30    NIEUW  t0 2023-07 = 72.63
+2026-12-03 13:45:30    NIEUW  t0 2023-06 = 71.08
+2026-12-03 13:45:30    NIEUW  t0 2023-05 = 70.82
+2026-12-03 13:45:30    NIEUW  t0 2023-04 = 69.1
+2026-12-03 13:45:30    NIEUW  t0 2023-03 = 68.9
+2026-12-03 13:45:30    NIEUW  t0 2023-02 = 68.44
+2026-12-03 13:45:30    NIEUW  t0 2023-01 = 67.95
+2026-12-03 13:45:30    NIEUW  t0 2022-12 = 71.23
+2026-12-03 13:45:30    NIEUW  t0 2022-11 = 72.87
+2026-12-03 13:45:30  Klaar: 760 nieuwe/herziene waarden.
+2026-12-03 13:45:31  Dashboard: /home/runner/work/herzieningswaarden/herzieningswaarden/dashboard.html
