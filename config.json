@@ -1,86 +1,195 @@
 {
-  "_uitleg": "Bronnen en indices. 'offset_vs' / 'offset_aanbesteding' = hoeveel maanden terug t.o.v. de maand van de vorderingsstaat (VS) of de aanbesteding. label_regex = tekst waarmee de rij/kolom van de index in het bronbestand herkend wordt.",
-
-  "bronnen": {
-    "fod_economie": {
-      "naam": "FOD Economie - prijsherzieningsindexen bouw",
-      "pagina": "https://economie.fgov.be/nl/themas/ondernemingen/specifieke-sectoren/bouw/prijsherzieningsindexen",
-      "link_regex": "\\.(xlsx|xls|csv)(\\?|$)",
-      "extra_bestanden": [
-        "https://economie.fgov.be/sites/default/files/Files/Entreprises/prix-construction-Indice-I-2021.xlsx"
-      ]
-    },
-    "statbel_cpi": {
-      "naam": "Statbel - consumptieprijsindex en gezondheidsindex",
-      "pagina": "https://statbel.fgov.be/nl/open-data/consumptieprijsindex-en-gezondheidsindex",
-      "link_regex": "\\.(xlsx|xls|csv|txt|zip)(\\?|$)",
-      "extra_paginas": [
-        "https://statbel.fgov.be/nl/themas/consumptieprijsindex/index-search"
-      ],
-      "extra_bestanden": []
-    },
-    "statbel_afzetprijzen": {
-      "naam": "Statbel - afzetprijsindexen industrie",
-      "pagina": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/prijzen/afzetprijsindexen-industrie",
-      "link_regex": "\\.(xlsx|xls)(\\?|$)",
-      "extra_bestanden": [
-        "https://statbel.fgov.be/sites/default/files/files/documents/Conjunctuur/4.10%20Afzetprijzen/PRESS_OPI08_WEB_NL.xlsx"
-      ]
-    }
+ "_uitleg": "Bronnen en indices. 'offset_vs' / 'offset_aanbesteding' = hoeveel maanden terug t.o.v. de maand van de vorderingsstaat (VS) of de aanbesteding. label_regex = tekst waarmee de rij/kolom van de index in het bronbestand herkend wordt.",
+ "bronnen": {
+  "fod_economie": {
+   "naam": "FOD Economie - prijsherzieningsindexen bouw",
+   "pagina": "https://economie.fgov.be/nl/themas/ondernemingen/specifieke-sectoren/bouw/prijsherzieningsindexen",
+   "link_regex": "\\.(xlsx|xls|csv)(\\?|$)",
+   "extra_bestanden": [
+    "https://economie.fgov.be/sites/default/files/Files/Entreprises/prix-construction-Indice-I-2021.xlsx"
+   ]
   },
-
-  "indices": [
-    {"code": "s",  "naam": "Lonen + sociale lasten (s)",        "bron": "fod_economie",
-     "label_regex": "(^|\\s)s\\s*(=|:|$)|loon|salaire|sociale lasten|charges sociales",
-     "offset_vs": 0, "offset_aanbesteding": 0},
-
-    {"code": "i",  "naam": "Index I-2021 (basis nov 2020 = 100)", "bron": "fod_economie",
-     "bestand_regex": "Indice-I", "blad_regex": "\\(Nl\\)", "label_regex": "^\\s*INDEX I-2021",
-     "offset_vs": -1, "offset_aanbesteding": -1},
-    {"code": "i+", "naam": "Index I+ (voortzetting oude index I)", "bron": "fod_economie",
-     "bestand_regex": "Indice-I", "blad_regex": "\\(Nl\\)", "label_regex": "^\\s*INDEX I\\+",
-     "offset_vs": -1, "offset_aanbesteding": -1},
-
-    {"code": "k1", "naam": "Index k1",                           "bron": "fod_economie",
-     "label_regex": "^\\s*k\\s*1\\b", "offset_vs": -1, "offset_aanbesteding": -1},
-    {"code": "k2", "naam": "Index k2",                           "bron": "fod_economie",
-     "label_regex": "^\\s*k\\s*2\\b", "offset_vs": -1, "offset_aanbesteding": -1},
-
-    {"code": "OW101", "naam": "Index OW101", "bron": "fod_economie",
-     "label_regex": "^\\s*(OW\\s*-?\\s*)?101(?!\\s*(bis|ter|quater))\\b", "offset_vs": -1, "offset_aanbesteding": -1},
-    {"code": "OW131", "naam": "Index OW131", "bron": "fod_economie",
-     "label_regex": "^\\s*(OW\\s*-?\\s*)?131(?!\\s*(bis|ter|quater))\\b", "offset_vs": -1, "offset_aanbesteding": -1},
-    {"code": "OW549", "naam": "Index OW549", "bron": "fod_economie",
-     "label_regex": "^\\s*(OW\\s*-?\\s*)?549(?!\\s*(bis|ter|quater))\\b", "offset_vs": -1, "offset_aanbesteding": -1},
-    {"code": "OW549ter", "naam": "Index OW549ter", "bron": "fod_economie",
-     "label_regex": "^\\s*(OW\\s*-?\\s*)?549\\s*ter\\b", "offset_vs": -1, "offset_aanbesteding": -1},
-    {"code": "OW550bis", "naam": "Index OW550bis", "bron": "fod_economie",
-     "label_regex": "^\\s*(OW\\s*-?\\s*)?550\\s*bis\\b", "offset_vs": -1, "offset_aanbesteding": -1},
-    {"code": "t0", "naam": "Index t0",                           "bron": "fod_economie",
-     "label_regex": "^\\s*t\\s*0\\b", "offset_vs": -1, "offset_aanbesteding": -1},
-    {"code": "t1", "naam": "Index t1",                           "bron": "fod_economie",
-     "label_regex": "^\\s*t\\s*1\\b", "offset_vs": -1, "offset_aanbesteding": -1},
-    {"code": "t2", "naam": "Index t2",                           "bron": "fod_economie",
-     "label_regex": "^\\s*t\\s*2\\b", "offset_vs": -1, "offset_aanbesteding": -1},
-
-    {"code": "ic", "naam": "Consumptieprijsindex",               "bron": "statbel_cpi",
-     "label_regex": "consumptieprijsindex|^\\s*cpi\\b|indice des prix", "uitsluiten_regex": "afgevlakt|gezondheid|sant",
-     "offset_vs": -1, "offset_aanbesteding": -1},
-    {"code": "ig", "naam": "Gezondheidsindex",                   "bron": "statbel_cpi",
-     "label_regex": "gezondheidsindex|indice sant", "uitsluiten_regex": "afgevlakt|liss",
-     "offset_vs": -1, "offset_aanbesteding": -1},
-
-    {"code": "nace2800", "naam": "Afzetprijsindex NACE 28.00 (binnenlandse markt)", "bron": "statbel_afzetprijzen",
-     "bestand_regex": "OPI08", "blad_regex": "binnenland",
-     "label_regex": "^\\s*(C\\s*)?28(\\.0+)?(\\s|$|[^.\\d])",
-     "offset_vs": -3, "offset_aanbesteding": -1},
-    {"code": "nace0020", "naam": "Afzetprijsindex totale industrie zonder bouw (05-36)", "bron": "statbel_afzetprijzen",
-     "bestand_regex": "OPI08", "blad_regex": "binnenland",
-     "label_regex": "^\\s*0020\\b|^\\s*totale industrie\\s*\\(zonder bouw",
-     "offset_vs": -3, "offset_aanbesteding": -1},
-    {"code": "nace2030", "naam": "Afzetprijsindex NACE 20.30 (binnenlandse markt)", "bron": "statbel_afzetprijzen",
-     "bestand_regex": "OPI08", "blad_regex": "binnenland",
-     "label_regex": "^\\s*(C\\s*)?20\\.?30\\b",
-     "offset_vs": -3, "offset_aanbesteding": -1}
-  ]
+  "statbel_cpi": {
+   "naam": "Statbel - consumptieprijsindex en gezondheidsindex",
+   "pagina": "https://statbel.fgov.be/nl/open-data/consumptieprijsindex-en-gezondheidsindex",
+   "link_regex": "\\.(xlsx|xls|csv|txt|zip)(\\?|$)",
+   "extra_paginas": [
+    "https://statbel.fgov.be/nl/themas/consumptieprijsindex/index-search"
+   ],
+   "extra_bestanden": []
+  },
+  "statbel_afzetprijzen": {
+   "naam": "Statbel - afzetprijsindexen industrie",
+   "pagina": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/prijzen/afzetprijsindexen-industrie",
+   "link_regex": "\\.(xlsx|xls)(\\?|$)",
+   "extra_bestanden": [
+    "https://statbel.fgov.be/sites/default/files/files/documents/Conjunctuur/4.10%20Afzetprijzen/PRESS_OPI08_WEB_NL.xlsx"
+   ]
+  }
+ },
+ "indices": [
+  {
+   "code": "s",
+   "naam": "Lonen + sociale lasten (s)",
+   "bron": "fod_economie",
+   "label_regex": "(^|\\s)s\\s*(=|:|$)|loon|salaire|sociale lasten|charges sociales",
+   "offset_vs": 0,
+   "offset_aanbesteding": 0
+  },
+  {
+   "code": "i",
+   "naam": "Index I-2021 (basis nov 2020 = 100)",
+   "bron": "fod_economie",
+   "bestand_regex": "Indice-I",
+   "blad_regex": "\\(Nl\\)",
+   "label_regex": "^\\s*INDEX I-2021",
+   "offset_vs": -1,
+   "offset_aanbesteding": -1
+  },
+  {
+   "code": "i+",
+   "naam": "Index I+ (voortzetting oude index I)",
+   "bron": "fod_economie",
+   "bestand_regex": "Indice-I",
+   "blad_regex": "\\(Nl\\)",
+   "label_regex": "^\\s*INDEX I\\+",
+   "offset_vs": -1,
+   "offset_aanbesteding": -1
+  },
+  {
+   "code": "k1",
+   "naam": "Index K1",
+   "bron": "fod_economie",
+   "bestand_regex": "K1-K2",
+   "blad_regex": "^NL$",
+   "label_regex": "^\\s*k\\s*1\\s*$",
+   "offset_vs": -1,
+   "offset_aanbesteding": -1
+  },
+  {
+   "code": "k2",
+   "naam": "Index K2",
+   "bron": "fod_economie",
+   "bestand_regex": "K1-K2",
+   "blad_regex": "^NL$",
+   "label_regex": "^\\s*k\\s*2\\s*$",
+   "offset_vs": -1,
+   "offset_aanbesteding": -1
+  },
+  {
+   "code": "OW101",
+   "naam": "Index OW101",
+   "bron": "fod_economie",
+   "label_regex": "^\\s*(OW\\s*-?\\s*)?101(?!\\s*(bis|ter|quater))\\b",
+   "offset_vs": -1,
+   "offset_aanbesteding": -1
+  },
+  {
+   "code": "OW131",
+   "naam": "Index OW131",
+   "bron": "fod_economie",
+   "label_regex": "^\\s*(OW\\s*-?\\s*)?131(?!\\s*(bis|ter|quater))\\b",
+   "offset_vs": -1,
+   "offset_aanbesteding": -1
+  },
+  {
+   "code": "OW549",
+   "naam": "Index OW549",
+   "bron": "fod_economie",
+   "label_regex": "^\\s*(OW\\s*-?\\s*)?549(?!\\s*(bis|ter|quater))\\b",
+   "offset_vs": -1,
+   "offset_aanbesteding": -1
+  },
+  {
+   "code": "OW549ter",
+   "naam": "Index OW549ter",
+   "bron": "fod_economie",
+   "label_regex": "^\\s*(OW\\s*-?\\s*)?549\\s*ter\\b",
+   "offset_vs": -1,
+   "offset_aanbesteding": -1
+  },
+  {
+   "code": "OW550bis",
+   "naam": "Index OW550bis",
+   "bron": "fod_economie",
+   "label_regex": "^\\s*(OW\\s*-?\\s*)?550\\s*bis\\b",
+   "offset_vs": -1,
+   "offset_aanbesteding": -1
+  },
+  {
+   "code": "t0",
+   "naam": "Index t0",
+   "bron": "fod_economie",
+   "label_regex": "^\\s*t\\s*0\\b",
+   "offset_vs": -1,
+   "offset_aanbesteding": -1
+  },
+  {
+   "code": "t1",
+   "naam": "Index t1",
+   "bron": "fod_economie",
+   "label_regex": "^\\s*t\\s*1\\b",
+   "offset_vs": -1,
+   "offset_aanbesteding": -1
+  },
+  {
+   "code": "t2",
+   "naam": "Index t2",
+   "bron": "fod_economie",
+   "label_regex": "^\\s*t\\s*2\\b",
+   "offset_vs": -1,
+   "offset_aanbesteding": -1
+  },
+  {
+   "code": "ic",
+   "naam": "Consumptieprijsindex",
+   "bron": "statbel_cpi",
+   "label_regex": "consumptieprijsindex|^\\s*cpi\\b|indice des prix",
+   "uitsluiten_regex": "afgevlakt|gezondheid|sant",
+   "offset_vs": -1,
+   "offset_aanbesteding": -1
+  },
+  {
+   "code": "ig",
+   "naam": "Gezondheidsindex",
+   "bron": "statbel_cpi",
+   "label_regex": "gezondheidsindex|indice sant",
+   "uitsluiten_regex": "afgevlakt|liss",
+   "offset_vs": -1,
+   "offset_aanbesteding": -1
+  },
+  {
+   "code": "nace2800",
+   "naam": "Afzetprijsindex NACE 28.00 machines (binnenlandse markt)",
+   "bron": "statbel_afzetprijzen",
+   "bestand_regex": "OPI",
+   "blad_regex": "binnenland",
+   "label_regex": "^\\s*(C\\s*)?28(\\.?0+)?\\s*$",
+   "offset_vs": -3,
+   "offset_aanbesteding": -1,
+   "label_kolom": 0
+  },
+  {
+   "code": "nace0020",
+   "naam": "Afzetprijsindex totale industrie zonder bouw (05-36)",
+   "bron": "statbel_afzetprijzen",
+   "bestand_regex": "OPI",
+   "blad_regex": "binnenland",
+   "label_regex": "^\\s*0020\\s*$",
+   "offset_vs": -3,
+   "offset_aanbesteding": -1,
+   "label_kolom": 0
+  },
+  {
+   "code": "nace2030",
+   "naam": "Afzetprijsindex NACE 20.30 verf en vernis (binnenlandse markt)",
+   "bron": "statbel_afzetprijzen",
+   "bestand_regex": "OPI",
+   "blad_regex": "binnenland",
+   "label_regex": "^\\s*(C\\s*)?20\\.?30\\s*$",
+   "offset_vs": -3,
+   "offset_aanbesteding": -1,
+   "label_kolom": 0
+  }
+ ]
 }

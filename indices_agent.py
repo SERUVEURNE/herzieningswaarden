@@ -239,6 +239,32 @@ def reeks_matrix(grid):
     return {}
 
 
+def _kol_maand(rij):
+    return {j: alleen_maandnaam(v) for j, v in enumerate(rij) if alleen_maandnaam(v)}
+
+
+def reeks_blok(grid, r, c):
+    """Label (bv. 'K1' of NACE '2800') met eronder rijen per jaar en maandnamen als kolomkoppen.
+    De maandkoppen staan net onder het label, of één keer bovenaan het blad (Statbel)."""
+    kandidaten = [(h, h + 1) for h in range(r + 1, min(r + 4, len(grid)))]
+    kandidaten += [(h, r + 1) for h in range(r - 1, -1, -1)]  # gemeenschappelijke kop erboven
+    for h, start in kandidaten:
+        kol_maand = _kol_maand(grid[h])
+        if len(kol_maand) < 6:
+            continue
+        reeks = {}
+        for i in range(start, len(grid)):
+            jr = next((jaar(v) for v in grid[i][:3] if jaar(v)), None)
+            if not jr:
+                break  # einde van het blok (lege rij of volgend label)
+            for j, mn in kol_maand.items():
+                w = getal(grid[i][j]) if j < len(grid[i]) else None
+                if w is not None:
+                    reeks[f"{jr:04d}-{mn:02d}"] = w
+        return reeks
+    return {}
+
+
 def langste_reeks_zonder_label(grid):
     beste = reeks_matrix(grid)
     if len(beste) >= 3:
@@ -252,17 +278,19 @@ def langste_reeks_zonder_label(grid):
     return beste
 
 
-def zoek_label(grid, label_regex, uitsluiten=None):
+def zoek_label(grid, label_regex, uitsluiten=None, label_kolom=None):
     pat = re.compile(label_regex, re.I)
     uit = re.compile(uitsluiten, re.I) if uitsluiten else None
     beste = {}
     for r, rij in enumerate(grid):
         for c, v in enumerate(rij):
+            if label_kolom is not None and c != label_kolom:
+                continue
             if isinstance(v, (int, float)) and not isinstance(v, bool) and c <= 1 and float(v) == int(v):
                 v = str(int(v))  # code als getal in de labelkolom (bv. 549)
             if not isinstance(v, str) or not pat.search(v) or (uit and uit.search(v)):
                 continue
-            for kand in (reeks_in_rij(grid, r, c), reeks_in_kolom(grid, r, c)):
+            for kand in (reeks_blok(grid, r, c), reeks_in_rij(grid, r, c), reeks_in_kolom(grid, r, c)):
                 if len(kand) > len(beste):
                     beste = kand
     return beste
@@ -418,7 +446,7 @@ def run(cfg, diagnose=False):
             continue
         beste, waar = {}, ""
         for bestand, blad, grid in tabellen:
-            reeks = zoek_label(grid, ind["label_regex"], ind.get("uitsluiten_regex")) if ind.get("label_regex") \
+            reeks = zoek_label(grid, ind["label_regex"], ind.get("uitsluiten_regex"), ind.get("label_kolom")) if ind.get("label_regex") \
                 else langste_reeks_zonder_label(grid)
             if len(reeks) > len(beste):
                 beste, waar = reeks, f"{bestand} / {blad}"
