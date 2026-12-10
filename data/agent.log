@@ -470,3 +470,43 @@
 2026-12-05 08:50:42    ✓ nace2030: 142 maanden, laatste 2026-10 = 132.46  (Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt)
 2026-12-05 08:50:42  Klaar: 0 nieuwe/herziene waarden.
 2026-12-05 08:50:42  Dashboard: /home/runner/work/herzieningswaarden/herzieningswaarden/dashboard.html
+2026-12-10 10:03:02  Bron: FOD Economie - prijsherzieningsindexen bouw
+2026-12-10 10:03:03    ↓ prix-construction-Indice-I-2021.xlsx (62 kB)
+2026-12-10 10:03:03    ↓ K1-K2-2018-20xx.xlsx (17 kB)
+2026-12-10 10:03:03    ↓ Indices-T-P-indexen-O-W-2018-20xx.xlsx (176 kB)
+2026-12-10 10:03:03    ↓ Historique-indices-T-P-waarden-O-W-2018-2023.xlsx (103 kB)
+2026-12-10 10:03:04    ↓ prijzen-bouw-waarden-S-s.pdf (539 kB)
+2026-12-10 10:03:04    ↓ prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf (500 kB)
+2026-12-10 10:03:05  Bron: Statbel - consumptieprijsindex en gezondheidsindex
+2026-12-10 10:03:06    ↓ List variables.xlsx (10 kB)
+2026-12-10 10:03:06    ↓ CPI All base years.zip (91 kB)
+2026-12-10 10:03:07    ↓ CPI All base years.xlsx (413 kB)
+2026-12-10 10:03:07    ↓ Historiek-1920-conv-2025.xls (857 kB)
+2026-12-10 10:03:08  Bron: Statbel - afzetprijsindexen industrie
+2026-12-10 10:03:08    ↓ PRESS_OPI08_WEB_NL.xlsx (136 kB)
+2026-12-10 10:03:08    ↓ Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx (445 kB)
+2026-12-10 10:03:09    ↓ Statbel_PRESS_OPI_WEB_2021_NL.xlsx (147 kB)
+2026-12-10 10:03:09    ↓ TABEL_WEBSITE_AANGEVERS_NL.xlsx (557 kB)
+2026-12-10 10:03:12    ↓ OPI_Indexation_tool_NL.xlsx (3953 kB)
+2026-12-10 10:03:12    ↓ OPI_coeff_conv_NL.xlsx (21 kB)
+2026-12-10 10:03:13    ↓ voorbeeld hulp indexatie 2024.xlsx (12 kB)
+2026-12-10 10:03:19    ✓ s: 12 maanden, laatste 2026-12 = 40.36  (prijzen-bouw-waarden-S-s.pdf)
+2026-12-10 10:03:19    ✓ i: 72 maanden, laatste 2026-10 = 154.61  (prix-construction-Indice-I-2021.xlsx / I_2021 (Nl))
+2026-12-10 10:03:19    ✓ i+: 72 maanden, laatste 2026-10 = 13881.0  (prix-construction-Indice-I-2021.xlsx / I_2021 (Nl))
+2026-12-10 10:03:19    ✓ k1: 106 maanden, laatste 2026-10 = 5727.0  (K1-K2-2018-20xx.xlsx / NL)
+2026-12-10 10:03:19    ✓ k2: 106 maanden, laatste 2026-10 = 6066.0  (K1-K2-2018-20xx.xlsx / NL)
+2026-12-10 10:03:19    ✓ OW101: 106 maanden, laatste 2026-10 = 108.49  (Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.)
+2026-12-10 10:03:19    ✓ OW131: 106 maanden, laatste 2026-10 = 129.95  (Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.)
+2026-12-10 10:03:19    ✓ OW549: 106 maanden, laatste 2026-10 = 134.59  (Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.)
+2026-12-10 10:03:19    ✓ OW549ter: 106 maanden, laatste 2026-10 = 134.59  (Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.)
+2026-12-10 10:03:19    ✓ OW550bis: 106 maanden, laatste 2026-10 = 168.85  (Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.)
+2026-12-10 10:03:20    ✓ t0: 202 maanden, laatste 2026-10 = 85.06  (prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf)
+2026-12-10 10:03:21    ✓ t1: 202 maanden, laatste 2026-10 = 101.34  (prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf)
+2026-12-10 10:03:21    ✓ t2: 202 maanden, laatste 2026-10 = 73.85  (prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf)
+2026-12-10 10:03:21    ✓ ic: 923 maanden, laatste 2026-11 = 143.13  (CPI All base years.xlsx / TA_ALL_BASE_YR)
+2026-12-10 10:03:21    ✓ ig: 395 maanden, laatste 2026-11 = 142.9  (CPI All base years.xlsx / TA_ALL_BASE_YR)
+2026-12-10 10:03:21    ✓ nace2800: 142 maanden, laatste 2026-10 = 131.93  (Statbel_PRESS_OPI_WEB_2021_NL.xlsx / Binnenlandse markt)
+2026-12-10 10:03:21    ✓ nace0020: 142 maanden, laatste 2026-10 = 136.93  (Statbel_PRESS_OPI_WEB_2021_NL.xlsx / Binnenlandse markt)
+2026-12-10 10:03:21    ✓ nace2030: 142 maanden, laatste 2026-10 = 132.46  (Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt)
+2026-12-10 10:03:21  Klaar: 0 nieuwe/herziene waarden.
+2026-12-10 10:03:22  Dashboard: /home/runner/work/herzieningswaarden/herzieningswaarden/dashboard.html
