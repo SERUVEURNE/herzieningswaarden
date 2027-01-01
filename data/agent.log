@@ -510,3 +510,57 @@
 2026-12-10 10:03:21    ✓ nace2030: 142 maanden, laatste 2026-10 = 132.46  (Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt)
 2026-12-10 10:03:21  Klaar: 0 nieuwe/herziene waarden.
 2026-12-10 10:03:22  Dashboard: /home/runner/work/herzieningswaarden/herzieningswaarden/dashboard.html
+2027-01-01 08:49:58  Bron: FOD Economie - prijsherzieningsindexen bouw
+2027-01-01 08:50:00    ↓ prix-construction-Indice-I-2021.xlsx (54 kB)
+2027-01-01 08:50:00    ↓ K1-K2-2018-20xx.xlsx (18 kB)
+2027-01-01 08:50:01    ↓ Indices-T-P-indexen-O-W-2018-20xx.xlsx (176 kB)
+2027-01-01 08:50:01    ↓ Historique-indices-T-P-waarden-O-W-2018-2023.xlsx (103 kB)
+2027-01-01 08:50:01    ↓ prijzen-bouw-waarden-S-s.pdf (539 kB)
+2027-01-01 08:50:02    ↓ prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf (500 kB)
+2027-01-01 08:50:02  Bron: Statbel - consumptieprijsindex en gezondheidsindex
+2027-01-01 08:50:03    ↓ List variables.xlsx (10 kB)
+2027-01-01 08:50:03    ↓ CPI All base years.zip (90 kB)
+2027-01-01 08:50:04    ↓ CPI All base years.xlsx (415 kB)
+2027-01-01 08:50:05    ↓ Historiek-1920-conv-2025.xls (858 kB)
+2027-01-01 08:50:05  Bron: Statbel - afzetprijsindexen industrie
+2027-01-01 08:50:06    ↓ PRESS_OPI08_WEB_NL.xlsx (136 kB)
+2027-01-01 08:50:06    ↓ Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx (446 kB)
+2027-01-01 08:50:07    ↓ Statbel_PRESS_OPI_WEB_2021_NL.xlsx (118 kB)
+2027-01-01 08:50:07    ↓ TABEL_WEBSITE_AANGEVERS_NL.xlsx (557 kB)
+2027-01-01 08:50:11    ↓ OPI_Indexation_tool_NL.xlsx (4063 kB)
+2027-01-01 08:50:11    ↓ OPI_coeff_conv_NL.xlsx (21 kB)
+2027-01-01 08:50:11    ↓ voorbeeld hulp indexatie 2024.xlsx (12 kB)
+2027-01-01 08:50:17    ✓ s: 12 maanden, laatste 2026-12 = 40.36  (prijzen-bouw-waarden-S-s.pdf)
+2027-01-01 08:50:17    ✓ i: 73 maanden, laatste 2026-11 = 154.08  (prix-construction-Indice-I-2021.xlsx / I_2021 (Nl))
+2027-01-01 08:50:17    ✓ i+: 73 maanden, laatste 2026-11 = 13833.0  (prix-construction-Indice-I-2021.xlsx / I_2021 (Nl))
+2027-01-01 08:50:17    ✓ k1: 107 maanden, laatste 2026-11 = 5703.0  (K1-K2-2018-20xx.xlsx / NL)
+2027-01-01 08:50:17    ✓ k2: 107 maanden, laatste 2026-11 = 6018.0  (K1-K2-2018-20xx.xlsx / NL)
+2027-01-01 08:50:17    ✓ OW101: 107 maanden, laatste 2026-11 = 107.94  (Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.)
+2027-01-01 08:50:17    ✓ OW131: 107 maanden, laatste 2026-11 = 123.75  (Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.)
+2027-01-01 08:50:17    ✓ OW549: 107 maanden, laatste 2026-11 = 128.44  (Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.)
+2027-01-01 08:50:17    ✓ OW549ter: 107 maanden, laatste 2026-11 = 128.44  (Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.)
+2027-01-01 08:50:18    ✓ OW550bis: 107 maanden, laatste 2026-11 = 152.69  (Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.)
+2027-01-01 08:50:18    ✓ t0: 202 maanden, laatste 2026-10 = 85.06  (prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf)
+2027-01-01 08:50:19    ✓ t1: 202 maanden, laatste 2026-10 = 101.34  (prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf)
+2027-01-01 08:50:19    ✓ t2: 202 maanden, laatste 2026-10 = 73.85  (prijzen-bouw-waarden-T0-tot-T5-asfalteerders-standaardbestek-250-versie-4-1.pdf)
+2027-01-01 08:50:19    ✓ ic: 924 maanden, laatste 2026-12 = 143.31  (CPI All base years.xlsx / TA_ALL_BASE_YR)
+2027-01-01 08:50:19    ✓ ig: 396 maanden, laatste 2026-12 = 143.43  (CPI All base years.xlsx / TA_ALL_BASE_YR)
+2027-01-01 08:50:19    ✓ nace2800: 143 maanden, laatste 2026-11 = 131.47  (Statbel_PRESS_OPI_WEB_2021_NL.xlsx / Binnenlandse markt)
+2027-01-01 08:50:19    ✓ nace0020: 143 maanden, laatste 2026-11 = 137.16  (Statbel_PRESS_OPI_WEB_2021_NL.xlsx / Binnenlandse markt)
+2027-01-01 08:50:19    ✓ nace2030: 143 maanden, laatste 2026-11 = 135.72  (Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt)
+2027-01-01 08:50:19    NIEUW  i 2026-11 = 154.08
+2027-01-01 08:50:19    NIEUW  i+ 2026-11 = 13833.0
+2027-01-01 08:50:19    NIEUW  k1 2026-11 = 5703.0
+2027-01-01 08:50:19    NIEUW  k2 2026-11 = 6018.0
+2027-01-01 08:50:19    NIEUW  OW101 2026-11 = 107.94
+2027-01-01 08:50:19    NIEUW  OW131 2026-11 = 123.75
+2027-01-01 08:50:19    NIEUW  OW549 2026-11 = 128.44
+2027-01-01 08:50:19    NIEUW  OW549ter 2026-11 = 128.44
+2027-01-01 08:50:19    NIEUW  OW550bis 2026-11 = 152.69
+2027-01-01 08:50:19    NIEUW  ic 2026-12 = 143.31
+2027-01-01 08:50:19    NIEUW  ig 2026-12 = 143.43
+2027-01-01 08:50:19    NIEUW  nace2800 2026-11 = 131.47
+2027-01-01 08:50:19    NIEUW  nace0020 2026-11 = 137.16
+2027-01-01 08:50:19    NIEUW  nace2030 2026-11 = 135.72
+2027-01-01 08:50:19  Klaar: 14 nieuwe/herziene waarden.
+2027-01-01 08:50:20  Dashboard: /home/runner/work/herzieningswaarden/herzieningswaarden/dashboard.html

@@ -431,6 +431,11 @@
      "w": 154.61,
      "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
      "op": "2026-12-03T12:52:11"
+    },
+    "2026-11": {
+     "w": 154.08,
+     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
+     "op": "2027-01-01T08:49:58"
     }
    },
    "naam": "Index I-2021 (basis nov 2020 = 100)",
@@ -800,6 +805,11 @@
      "w": 13881.0,
      "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
      "op": "2026-12-03T12:52:11"
+    },
+    "2026-11": {
+     "w": 13833.0,
+     "bron": "prix-construction-Indice-I-2021.xlsx / I_2021 (Nl)",
+     "op": "2027-01-01T08:49:58"
     }
    },
    "naam": "Index I+ (voortzetting oude index I)",
@@ -1339,6 +1349,11 @@
      "w": 5727.0,
      "bron": "K1-K2-2018-20xx.xlsx / NL",
      "op": "2026-12-03T13:13:01"
+    },
+    "2026-11": {
+     "w": 5703.0,
+     "bron": "K1-K2-2018-20xx.xlsx / NL",
+     "op": "2027-01-01T08:49:58"
     }
    },
    "naam": "Index K1",
@@ -1878,6 +1893,11 @@
      "w": 6066.0,
      "bron": "K1-K2-2018-20xx.xlsx / NL",
      "op": "2026-12-03T13:13:01"
+    },
+    "2026-11": {
+     "w": 6018.0,
+     "bron": "K1-K2-2018-20xx.xlsx / NL",
+     "op": "2027-01-01T08:49:58"
     }
    },
    "naam": "Index K2",
@@ -2417,6 +2437,11 @@
      "w": 108.49,
      "bron": "Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.",
      "op": "2026-12-03T12:52:11"
+    },
+    "2026-11": {
+     "w": 107.94,
+     "bron": "Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.",
+     "op": "2027-01-01T08:49:58"
     }
    },
    "naam": "Index OW101",
@@ -2956,6 +2981,11 @@
      "w": 129.95,
      "bron": "Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.",
      "op": "2026-12-03T12:52:11"
+    },
+    "2026-11": {
+     "w": 123.75,
+     "bron": "Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.",
+     "op": "2027-01-01T08:49:58"
     }
    },
    "naam": "Index OW131",
@@ -3495,6 +3525,11 @@
      "w": 134.59,
      "bron": "Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.",
      "op": "2026-12-03T13:25:41"
+    },
+    "2026-11": {
+     "w": 128.44,
+     "bron": "Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.",
+     "op": "2027-01-01T08:49:58"
     }
    },
    "naam": "Index OW549",
@@ -4034,6 +4069,11 @@
      "w": 134.59,
      "bron": "Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.",
      "op": "2026-12-03T13:25:41"
+    },
+    "2026-11": {
+     "w": 128.44,
+     "bron": "Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.",
+     "op": "2027-01-01T08:49:58"
     }
    },
    "naam": "Index OW549ter",
@@ -4573,6 +4613,11 @@
      "w": 168.85,
      "bron": "Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.",
      "op": "2026-12-03T13:25:41"
+    },
+    "2026-11": {
+     "w": 152.69,
+     "bron": "Indices-T-P-indexen-O-W-2018-20xx.xlsx / Indices T.P.",
+     "op": "2027-01-01T08:49:58"
     }
    },
    "naam": "Index OW550bis",
@@ -12254,6 +12299,11 @@
      "w": 143.13,
      "bron": "CPI All base years.xlsx / TA_ALL_BASE_YR",
      "op": "2026-12-03T13:25:41"
+    },
+    "2026-12": {
+     "w": 143.31,
+     "bron": "CPI All base years.xlsx / TA_ALL_BASE_YR",
+     "op": "2027-01-01T08:49:58"
     }
    },
    "naam": "Consumptieprijsindex (basis 2013 = 100)",
@@ -14238,6 +14288,11 @@
      "w": 142.9,
      "bron": "CPI All base years.xlsx / TA_ALL_BASE_YR",
      "op": "2026-12-03T13:25:41"
+    },
+    "2026-12": {
+     "w": 143.43,
+     "bron": "CPI All base years.xlsx / TA_ALL_BASE_YR",
+     "op": "2027-01-01T08:49:58"
     }
    },
    "naam": "Gezondheidsindex (basis 2013 = 100)",
@@ -14957,6 +15012,11 @@
      "w": 131.93,
      "bron": "Statbel_PRESS_OPI_WEB_2021_NL.xlsx / Binnenlandse markt",
      "op": "2026-12-03T13:13:01"
+    },
+    "2026-11": {
+     "w": 131.47,
+     "bron": "Statbel_PRESS_OPI_WEB_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2027-01-01T08:49:58"
     }
    },
    "naam": "Afzetprijsindex NACE 28.00 machines (binnenlandse markt)",
@@ -15676,6 +15736,11 @@
      "w": 136.93,
      "bron": "Statbel_PRESS_OPI_WEB_2021_NL.xlsx / Binnenlandse markt",
      "op": "2026-12-03T13:13:01"
+    },
+    "2026-11": {
+     "w": 137.16,
+     "bron": "Statbel_PRESS_OPI_WEB_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2027-01-01T08:49:58"
     }
    },
    "naam": "Afzetprijsindex totale industrie zonder bouw (05-36)",
@@ -16395,6 +16460,11 @@
      "w": 85.98,
      "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
      "op": "2026-12-03T13:44:59"
+    },
+    "2026-11": {
+     "w": 135.72,
+     "bron": "Statbel_TABEL_WEBSITE_AANGEVERS_2021_NL.xlsx / Binnenlandse markt",
+     "op": "2027-01-01T08:49:58"
     }
    },
    "naam": "Afzetprijsindex NACE 20.30 verf en vernis (binnenlandse markt)",
@@ -18139,6 +18209,46 @@
    },
    "wijzigingen": [],
    "aantal_wijzigingen": 0
+  },
+  {
+   "op": "2027-01-01T08:49:58",
+   "status": {
+    "fod_economie": {
+     "naam": "FOD Economie - prijsherzieningsindexen bouw",
+     "url": "https://economie.fgov.be/nl/themas/ondernemingen/specifieke-sectoren/bouw/prijsherzieningsindexen",
+     "bestanden": 6,
+     "ok": true
+    },
+    "statbel_cpi": {
+     "naam": "Statbel - consumptieprijsindex en gezondheidsindex",
+     "url": "https://statbel.fgov.be/nl/open-data/consumptieprijsindex-en-gezondheidsindex",
+     "bestanden": 4,
+     "ok": true
+    },
+    "statbel_afzetprijzen": {
+     "naam": "Statbel - afzetprijsindexen industrie",
+     "url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/prijzen/afzetprijsindexen-industrie",
+     "bestanden": 7,
+     "ok": true
+    }
+   },
+   "wijzigingen": [
+    "NIEUW  i 2026-11 = 154.08",
+    "NIEUW  i+ 2026-11 = 13833.0",
+    "NIEUW  k1 2026-11 = 5703.0",
+    "NIEUW  k2 2026-11 = 6018.0",
+    "NIEUW  OW101 2026-11 = 107.94",
+    "NIEUW  OW131 2026-11 = 123.75",
+    "NIEUW  OW549 2026-11 = 128.44",
+    "NIEUW  OW549ter 2026-11 = 128.44",
+    "NIEUW  OW550bis 2026-11 = 152.69",
+    "NIEUW  ic 2026-12 = 143.31",
+    "NIEUW  ig 2026-12 = 143.43",
+    "NIEUW  nace2800 2026-11 = 131.47",
+    "NIEUW  nace0020 2026-11 = 137.16",
+    "NIEUW  nace2030 2026-11 = 135.72"
+   ],
+   "aantal_wijzigingen": 14
   }
  ]
 }
