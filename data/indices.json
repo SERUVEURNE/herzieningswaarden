@@ -18249,6 +18249,31 @@
     "NIEUW  nace2030 2026-11 = 135.72"
    ],
    "aantal_wijzigingen": 14
+  },
+  {
+   "op": "2027-01-02T08:41:33",
+   "status": {
+    "fod_economie": {
+     "naam": "FOD Economie - prijsherzieningsindexen bouw",
+     "url": "https://economie.fgov.be/nl/themas/ondernemingen/specifieke-sectoren/bouw/prijsherzieningsindexen",
+     "bestanden": 6,
+     "ok": true
+    },
+    "statbel_cpi": {
+     "naam": "Statbel - consumptieprijsindex en gezondheidsindex",
+     "url": "https://statbel.fgov.be/nl/open-data/consumptieprijsindex-en-gezondheidsindex",
+     "bestanden": 4,
+     "ok": true
+    },
+    "statbel_afzetprijzen": {
+     "naam": "Statbel - afzetprijsindexen industrie",
+     "url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/prijzen/afzetprijsindexen-industrie",
+     "bestanden": 7,
+     "ok": true
+    }
+   },
+   "wijzigingen": [],
+   "aantal_wijzigingen": 0
   }
  ]
 }
